@@ -550,6 +550,269 @@ A finalidade da utilização dos gases isobutano, butano e propano neste aerosso
   )
 ]
 
+// Questão 71
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Fácil",
+  numero: 71,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Ambiental",
+  nova-pagina: true,
+)[
+  Suponha que você seja um consultor e foi contratado para assessorar a implantação de uma matriz energética em um pequeno país com as seguintes características: região plana, chuvosa e com ventos constantes, dispondo de poucos recursos hídricos e sem reservatórios de combustíveis fósseis.
+
+De acordo com as características desse país, a matriz energética de menor impacto e risco ambientais é a baseada na energia
+
+  #alternativas(
+    [dos biocombustíveis, pois tem menor impacto ambiental e maior disponibilidade.], // a
+    [solar, pelo seu baixo custo e pelas características do país favoráveis à sua implantação.], // b
+    [nuclear, por ter menor risco ambiental e ser adequada a locais com menor extensão territorial.], // c
+    [hidráulica, devido ao relevo, à extensão territorial do país e aos recursos naturais disponíveis.], // d
+    [eólica, pelas características do país e por não gerar gases do efeito estufa nem resíduos de operação.], // e
+  )
+]
+
+// Questão 76
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 76,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Inorgânica: Funções Inorgânicas",
+  nova-pagina: true,
+)[
+  Os tubos de PVC, material organoclorado sintético, são normalmente utilizados como encanamento na construção civil. Ao final da sua vida útil, uma das formas de descarte desses tubos pode ser a incineração. Nesse processo libera-se $"HCℓ"$ (g), cloreto de hidrogênio, dentre outras substâncias. Assim, é necessário um tratamento para evitar o problema da emissão desse poluente.
+
+  Entre as alternativas possíveis para o tratamento, é apropriado canalizar e borbulhar os gases provenientes da incineração em
+
+  #alternativas(
+    [água dura.], // a
+    [água de cal.], // b
+    [água salobra.], // c
+    [água destilada.], // d
+    [água desmineralizada.], // e
+  )
+]
+
+// Questão 79
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Difícil",
+  numero: 79,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Orgânica: Forças intermoleculares",
+  nova-pagina: true,
+)[
+  O armazenamento de certas vitaminas no organismo apresenta grande dependência de sua solubilidade. Por exemplo, vitaminas hidrossolúveis devem ser incluídas na dieta diária, enquanto vitaminas lipossolúveis são armazenadas em quantidades suficientes para evitar doenças causadas pela sua carência. A seguir são apresentadas as estuturas químicas de cinco vitaminas necessárias ao organismo.
+
+  #align(center)[
+    #image(
+      "imagens/2012/q79_2012.png",
+      width: 100%
+    )
+  ]
+
+  Dentre as vitaminas apresentadas na figura, aquela que necessita de maior suplementação diária é
+
+  #alternativas(
+    [I.], // a
+    [II.], // b
+    [III.], // c
+    [IV.], // d
+    [V.], // e
+  )
+]
+
+// Questão 82
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 82,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Eletroquímica",
+  nova-pagina: true,
+)[
+  O boato de que os lacres das latas de alumínio teriam um alto valor comercial levou muitas pessoas a juntarem esse material na expectativa de ganhar dinheiro com sua venda. As empresas fabricantes de alumínio esclarecem que isso não passa de uma “lenda urbana”, pois ao retirar o anel da lata, dificulta-se a reciclagem do alumínio. Como a liga do qual é feito o anel contém alto teor de magnésio, se ele não estiver junto com a lata, fica mais fácil ocorrer a oxidação do alumínio no forno. A tabela apresenta as semirreações e os valores de potencial padrão de redução de alguns metais:
+
+  #align(center)[
+    #image(
+      "imagens/2012/q82_2012.png",
+      width: 50%
+    )
+  ]
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) Disponível em: www.sucatas.com. Acesso em: 28 fev. 2012 (adaptado).
+    ]
+  ]  
+
+  Com base no texto e na tabela, que metais poderiam entrar na composição do anel das latas com a mesma função do magnésio, ou seja, proteger o alumínio da oxidação nos fornos e não deixar diminuir o rendimento da sua reciclagem?
+
+  #alternativas(
+    [Somente o lítio, pois ele possui o menor potencial de redução.], // a
+    [Somente o cobre, pois ele possui o maior potencial de redução.], // b
+    [Somente o potássio, pois ele possui potencial de redução mais próximo do magnésio.], // c
+    [Somente o cobre e o zinco, pois eles sofrem oxidação mais facilmente que o alumínio.], // d
+    [Somente o lítio e o potássio, pois seus potenciais de redução são menores do que o do alumínio.], // e
+  )
+]
+
+// Questão 84
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Difícil",
+  numero: 84,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Radioatividade",
+  nova-pagina: true,
+)[
+  A falta de conhecimento em relação ao que vem a ser um material radioativo e quais os efeitos, consequências e usos da irradiação pode gerar o medo e a tomada de decisões equivocadas, como a apresentada no exemplo a seguir.
+
+  "Uma companhia aérea negou-se a transportar material médico por este portar um certificado de esterilização por irradiação."
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) Física na Escola, v. 8, n. 2, 2007 (adaptado).
+    ]
+  ]  
+
+  A decisão tomada pela companhia é equivocada, pois
+
+  #alternativas(
+    [o material é incapaz de acumular radiação, não se tornando radioativo por ter sido irradiado.], // a
+    [a utilização de uma embalagem é suficiente para bloquear a radiação emitida pelo material.], // b
+    [a contaminação radioativa do material não se prolifera da mesma forma que as infecções por microrganismos.], // c
+    [o material irradiado emite radiação de intensidade abaixo daquela que ofereceria risco à saúde.], // d
+    [o intervalo de tempo após a esterilização é suficiente para que o material não emita mais radiação.], // e
+  )
+]
+
+// Questão 86
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Fácil",
+  numero: 86,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Soluções",
+  nova-pagina: true,
+)[
+  Osmose é um processo espontâneo que ocorre em todos os organismos vivos e é essencial à manutenção da vida. Uma solução 0,15 mol/L de $"NaCℓ"$ (cloreto de sódio) possui a mesma pressão osmótica das soluções presentes nas células humanas.
+
+  A imersão de uma célula humana em uma solução 0,20 mol/L de $"NaCℓ"$ tem, como consequência, a
+
+  #alternativas(
+    [adsorção de íons $"Na"^+$ sobre a superfície da célula.], // a
+    [difusão rápida de íons $"Na"^+$ para o interior da célula.], // b
+    [diminuição da concentração das soluções presentes na célula.], // c
+    [transferência de íons $"Na"^+$ da célula para a solução.], // d
+    [transferência de moléculas de água do interior da célula para a solução.], // e
+  )
+]
+
+// Questão 89
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Fácil",
+  numero: 89,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Forças Intermoleculares",
+  nova-pagina: true,
+)[
+  Quando colocados em água, os fosfolipídeos tendem a formar lipossomos, estruturas formadas por uma bicamada lipídica, conforme mostrado na figura. Quando rompida, essa estrutura tende a se reorganizar em um novo lipossomo
+
+  #align(center)[
+    #image(
+      "imagens/2012/q89_2012.webp",
+      width: 80%
+    )
+  ]
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) Disponível em: http://course1.winona.edu. Acesso em: 1 mar. 2012 (adaptado).
+    ]
+  ]  
+
+  Esse arranjo característico se deve ao fato de os fosfolipídios apresentarem uma natureza
+
+  #alternativas(
+    [polar, ou seja, serem inteiramente solúveis em água.], // a
+    [apolar, ou seja, não serem solúveis em solução aquosa.], // b
+    [anfotérica, ou seja, podem comportar-se como ácidos e bases.], // c
+    [insaturada, ou seja, possuírem duplas ligações em sua estrutura.], // d
+    [anfifílica, ou seja, possuírem uma parte hidrofílica e outra hidrofóbica.], // e
+  )
+]
+
+// Questão 90
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 90,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Teoria Atômico-Molecular",
+  nova-pagina: true,
+)[
+  Aspartame é um edulcorante artificial (adoçante dietético) que apresenta potencial adoçante 200 vezes maior que o açúcar comum, permitindo seu uso em pequenas quantidades. Muito usado pela indústria alimentícia, principalmente nos refrigerantes _diet_, tem valor energético que corresponde a 4 calorias/grama. É contraindicado a portadores de fenilcetonúria, uma doença genética rara que provoca o acúmulo da fenilalanina no organismo, causando retardo mental. O IDA (índice diário aceitável) desse adoçante é 40 mg/kg de massa corpórea.
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) Disponível em: http://boaspraticasfarmaceuticas.blogspot.com. Acesso em: 27 fev. 2012.
+    ]
+  ]  
+
+  Com base nas informações do texto, a quantidade máxima recomendada de aspartame, em mol, que uma pessoa de 70 kg de massa corporal pode ingerir por dia é mais próxima de Dado: massa molar do aspartame = 294 g/mol
+
+  #alternativas(
+    [1,3 × 10⁻⁴.], // a
+    [9,5 × 10⁻³.], // b
+    [4 × 10⁻².], // c
+    [2,6.], // d
+    [823.], // e
+  )
+]
+
 ///////////////////////
 // Seção de Gabarito //
 ///////////////////////
@@ -578,10 +841,13 @@ A finalidade da utilização dos gases isobutano, butano e propano neste aerosso
     [66], [A], [Química Orgânica: Reações Orgãnicas], [Muito Difícil],
     [69], [C], [Conceitos modernos de Ácido-Base], [Fácil],
     [70], [D], [Química Orgânica: Propriedades dos compostos orgânicos], [Muito Difícil],
-    [71], [Y], [Química Ambiental], [Muito Fácil],
-    [76], [Y], [Química Inorgânica], [Médio],
-    [82], [Y], [Eletroquímica], [Médio],
-    [84], [Y], [Radioatividade], [Muito Difícil],
-    [90], [Y], [Teoria Atômico-Molecular], [Médio],
+    [71], [E], [Química Ambiental], [Muito Fácil],
+    [76], [B], [Química Inorgânica], [Médio],
+    [79], [C], [Química Orgânica: Forças Intermoleculares], [Médio],
+    [82], [E], [Eletroquímica], [Médio],
+    [84], [A], [Radioatividade], [Muito Difícil],
+    [86], [E], [Soluções], [Fácil],
+    [89], [E], [Forças Intermoleculares], [Fácil],
+    [90], [B], [Teoria Atômico-Molecular], [Médio],
   )
 ]
