@@ -229,7 +229,7 @@
 
 #secao-ano("ENEM 2012")
 
-// Questão XX
+// Questão 46
 
 #questao(
   macroarea: "Natureza",
@@ -820,7 +820,7 @@ De acordo com as características desse país, a matriz energética de menor imp
 
 #align(center)[
   #text(size: 1.5em)[
-    == Gabarito
+    == Gabarito 2012
   ]
   #v(1em)
 
