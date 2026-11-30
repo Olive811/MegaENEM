@@ -337,6 +337,219 @@ A finalidade da utilização dos gases isobutano, butano e propano neste aerosso
   )
 ]
 
+// Questão 58
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Fácil",
+  numero: 58,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Orgânica: Reações Orgânicas",
+  nova-pagina: true,
+)[
+  A própolis é um produto natural conhecido por suas propriedades anti-inflamatórias e cicatrizantes. Esse material contém mais de 200 compostos identificados até o momento. Dentre eles, alguns são de estrutura simples, como é o caso do $"C"_6"H"_5"CO"_2"CH"_2"CH"_3$, cuja estrutura está mostrada a seguir.
+
+  #align(center)[
+    #image(
+      "imagens/2012/q58_2012.png",
+      width: 50%
+    )
+  ]
+
+  O ácido carboxílico e o álcool capazes de produzir o éster em apreço por meio da reação de esterificação são, respectivamente,
+
+  #alternativas(
+    [ácido benzoico e etanol.], // a
+    [ácido propanoico e hexanol.], // b
+    [ácido fenilacético e metanol.], // c
+    [ácido propiônico e cicloexanol.], // d
+    [ácido acético e álcool benzílico.], // e
+  )
+]
+
+// Questão 59
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 59,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Estequiometria",
+  nova-pagina: true,
+)[
+  No Japão, um movimento nacional para a promoção da luta contra o aquecimento global leva o slogan: *1 pessoa, 1 dia, 1 kg de $"CO"_2$ a menos!* A ideia é cada pessoa reduzir em 1 kg a quantidade de $"CO"_2$ emitida todo dia, por meio de pequenos gestos ecológicos, como diminuir a queima de gás de cozinha.
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) *Um hamburguer ecológico? É pra já!* Disponível em: http://lqes.iqm.unicamp.br. Acesso em: 24 fev. 2012 (adaptado).
+    ]
+  ]  
+
+  Considerando um processo de combustão completa de um gás de cozinha composto exclusivamente por butano ($"C"_4"H"_10$), a mínima quantidade desse gás que um japonês deve deixar de queimar para atender à meta diária, apenas com esse gesto, é de 
+  
+  *Dados:* $"CO"_2$ (44 g / mol); $"C"_4"H"_10$ (58 g / mol)
+
+  #alternativas(
+    [0,25 kg.], // a
+    [0,33 kg.], // b
+    [1,0 kg.], // c
+    [1,3 kg.], // d
+    [3,0 kg.], // e
+  )
+]
+
+// Questão 66
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Difícil",
+  numero: 66,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Orgânica: Reações Orgânicas",
+  nova-pagina: true,
+)[
+  O benzeno é um hidrocarboneto aromático presente no petróleo, no carvão e em condensados de gás natural. Seus metabólitos são altamente tóxicos e se depositam na medula óssea e nos tecidos gordurosos. O limite de exposição pode causar anemia, câncer (leucemia) e distúrbios do comportamento. Em termos de reatividade química, quando um eletrófilo se liga ao benzeno, ocorre a formação de um intermediário, o carbocátion. Por fim, ocorre a adição ou substituição eletrofílica.
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) Disponível em: www.sindipetro.org.br. Acesso em: 1 mar. 2012 (adaptado).
+    ]
+  ]  
+
+  #align(center)[
+    #image(
+      "imagens/2012/q66_2012.png",
+      width: 100%
+    )
+  ]
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) Disponível em: www.qmc.ufsc.br. Acesso em: 1 mar. 2012 (adaptado).
+    ]
+  ]  
+
+  Com base no texto e no gráfico do progresso da reação apresentada, as estruturas químicas encontradas em I, II e III são, respectivamente:
+
+  #alternativas(
+    [
+      #align(left)[
+        #image(
+          "imagens/2012/q66_2012_a.png",
+          width: 80%
+        )
+      ]
+    ], // a
+    [
+      #align(left)[
+        #image(
+          "imagens/2012/q66_2012_b.png",
+          width: 80%
+        )
+      ]
+    ], // b
+    [
+      #align(left)[
+        #image(
+          "imagens/2012/q66_2012_c.png",
+          width: 80%
+        )
+      ]
+    ], // c
+    [
+      #align(left)[
+        #image(
+          "imagens/2012/q66_2012_d.png",
+          width: 80%
+        )
+      ]
+    ], // d
+    [
+      #align(left)[
+        #image(
+          "imagens/2012/q66_2012_e.png",
+          width: 80%
+        )
+      ]
+    ], // e
+  )
+]
+
+// Questão 69
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Fácil",
+  numero: 69,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Conceitos modernos de Ácido-Base",
+  nova-pagina: true,
+)[
+  Uma dona de casa acidentalmente deixou cair na geladeira a água proveniente do degelo de um peixe, o que deixou um cheiro forte e desagradável dentro do eletrodoméstico. Sabe-se que o odor característico de peixe se deve às aminas e que esses compostos se comportam como bases.
+
+  Na tabela são listadas as concentrações hidrogeniônicas de alguns materiais encontrados na cozinha, que a dona de casa pensa em utilizar na limpeza da geladeira.
+
+  #align(center)[
+    #image(
+      "imagens/2012/q69_2012.png",
+      width: 80%
+    )
+  ]
+
+  Dentre os materiais listados, quais são apropriados para amenizar esse odor?
+
+  #alternativas(
+    [Álcool ou sabão.], // a
+    [Suco de limão ou álcool.], // b
+    [Suco de limão ou vinagre.], // c
+    [Suco de limão, leite ou sabão.], // d
+    [Sabão ou carbonato de sódio/barrilha.], // e
+  )
+]
+
+// Questão 70
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Difícil",
+  numero: 70,
+  prova: "ENEM",
+  ano: 2012,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Orgânica: Propriedades dos compostos orgânicos",
+  nova-pagina: true,
+)[
+  Em uma planície, ocorreu um acidente ambiental em decorrência do derramamento de grande quantidade de um hidrocarboneto que se apresenta na forma pastosa à temperatura ambiente. Um químico ambiental utilizou uma quantidade apropriada de uma solução de para-dodecil-benzenossulfonato de sódio, um agente tensoativo sintético, para diminuir os impactos desse acidente.
+
+  Essa intervenção produz resultados positivos para o ambiente porque
+
+  #alternativas(
+    [promove uma reação de substituição no hidrocarboneto, tornando-o menos letal ao ambiente.], // a
+    [a hidrólise do para-dodecil-benzenossulfonato de sódio produz energia térmica suficiente para vaporizar o hidrocarboneto.], // b
+    [a mistura desses reagentes provoca a combustão do hidrocarboneto, o que diminui a quantidade dessa substância na natureza.], // c
+    [a solução de para-dodecil-benzenossulfonato possibilita a solubilização do hidrocarboneto.], // d
+    [o reagente adicionado provoca uma solidificação do hidrocarboneto, o que facilita sua retirada do ambiente.], // e
+  )
+]
+
 ///////////////////////
 // Seção de Gabarito //
 ///////////////////////
@@ -360,11 +573,11 @@ A finalidade da utilização dos gases isobutano, butano e propano neste aerosso
     [46], [B], [Química Ambiental], [Médio],
     [49], [B], [Química Orgânica: Funções Orgânicas], [Médio],
     [53], [A], [Química Ambiental], [Fácil],
-    [58], [Y], [Química Orgânica: Reações Orgânicas], [Fácil],
-    [59], [Y], [Estequimetria], [Médio],
-    [66], [Y], [Química Orgânica: Reações Orgãnicas], [Muito Difícil],
-    [69], [Y], [Conceitos modernos de Ácido-Base], [Fácil],
-    [70], [Y], [Química Orgânica: Propriedades dos compostos orgânicos], [Muito Difícil],
+    [58], [A], [Química Orgânica: Reações Orgânicas], [Fácil],
+    [59], [B], [Estequiometria], [Médio],
+    [66], [A], [Química Orgânica: Reações Orgãnicas], [Muito Difícil],
+    [69], [C], [Conceitos modernos de Ácido-Base], [Fácil],
+    [70], [D], [Química Orgânica: Propriedades dos compostos orgânicos], [Muito Difícil],
     [71], [Y], [Química Ambiental], [Muito Fácil],
     [76], [Y], [Química Inorgânica], [Médio],
     [82], [Y], [Eletroquímica], [Médio],
