@@ -444,6 +444,148 @@
   )
 ]
 
+// Questão 74
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 74,
+  prova: "ENEM PPL",
+  ano: 2012,
+  caderno: "Branco",
+  dia: 1,
+  conteudo: "Forças Intermoleculares",
+  nova-pagina: true,
+)[
+  A fosfatidilserina é um fosfolipídio aniônico cuja interação com cálcio livre regula processos de transdução celular e vem sendo estudada no desenvolvimento de biossensores nanométricos. A figura representa a estrutura da fosfatidilserina:
+
+  // Imagem
+
+  #align(center)[
+    #image(
+      "imagens/2012_ppl/q74_2012_ppl.png",
+      width: 100%
+    )
+  ]
+
+  // Referências
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) 
+    ]
+  ]  
+
+  Com base nas informações do texto, a natureza da interação da fosfatidilserina com o cálcio livre é do tipo
+
+  Dado: número atômico do elemento cálcio: 20
+
+  #alternativas(
+    [iônica somente com o grupo aniônico fosfato, já que o cálcio livre é um cátion monovalente.], // a
+    [iônica com o cátion amônio, porque o cálcio livre é representado como um ânion monovalente.], // b
+    [iônica com os grupos aniônicos fosfato e carboxila, porque o cálcio em sua forma livre é um cátion divalente.], // c
+    [covalente com qualquer dos grupos não carregados da fosfatidilserina, uma vez que estes podem doar elétrons ao cálcio livre para formar a ligação.], // d
+    [covalente com qualquer grupo catiônico da fosfatidilserina, visto que o cálcio na sua forma livre poderá compartilhar seus elétrons com tais grupos.], // e
+  )
+]
+
+// Questão 75
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 75,
+  prova: "ENEM PPL",
+  ano: 2012,
+  caderno: "Branco",
+  dia: 1,
+  conteudo: "Química Orgânica: Reações Orgânicas",
+  nova-pagina: true,
+)[
+  Um dos métodos de produção de biodiesel envolve a transesterificação do óleo de soja utilizando metanol em meio básico (NaOH ou KOH), que precisa ser realizada na ausência de água. A figura mostra o esquema reacional da produção de biodiesel, em que R representa as diferentes cadeias hidrocarbônicas dos ésteres de ácidos graxos.
+
+#align(center)[
+  #image(
+    "imagens/2012_ppl/q75_2012_ppl.png",
+    width: 100%
+  )
+]
+
+  A ausência de água no meio reacional se faz necessária para
+
+  #alternativas(
+    [manter o meio reacional no estado sólido.], // a
+    [manter a elevada concentração do meio reacional.], // b
+    [manter constante o volume de óleo no meio reacional.], // c
+    [evitar a diminuição da temperatura da mistura reacional.], // d
+    [evitar a hidrólise dos ésteres no meio reacional e a formação de sabão.], // e
+  )
+]
+
+// Questão 79
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 79,
+  prova: "ENEM PPL",
+  ano: 2012,
+  caderno: "Branco",
+  dia: 1,
+  conteudo: "Estequiometria",
+  nova-pagina: true,
+)[
+  Pesquisadores conseguiram produzir grafita magnética por um processo inédito em forno com atmosfera controlada e em temperaturas elevadas. No forno são colocados grafita comercial em pó e óxido metálico, tal como $"CuO"$. Nessas condições, o óxido é reduzido e ocorre a oxidação da grafita, com a introdução de pequenos defeitos, dando origem à propriedade magnética do material.
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) VASCONCELOS, Y. *Um ímã diferente.* Disponível em: http://revistapesquisa.fapesp.br. Acesso em: 24 fev. 2012 (adaptado).
+    ]
+  ]  
+
+  Considerando o processo descrito com um rendimento de 100%, 8 g de $"CuO"$ produzirão uma massa de $"CO"_2$ igual a
+
+  Dados: Massa molar em g/mol: C = 12; O = 16; Cu = 64
+
+  #alternativas(
+    [2,2 g.], // a
+    [2,8 g.], // b
+    [3,7 g.], // c
+    [4,4 g.], // d
+    [5,5 g.], // e
+  )
+]
+
+// Questão 81
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Fácil",
+  numero: 81,
+  prova: "ENEM PPL",
+  ano: 2012,
+  caderno: "Branco",
+  dia: 1,
+  conteudo: "Atomística",
+  nova-pagina: true,
+)[
+  A grafita é uma variedade alotrópica do carbono. Trata-se de um sólido preto, macio e escorregadio, que apresenta brilho característico e boa condutibilidade elétrica.
+
+  Considerando essas propriedades, a grafita tem potencial de aplicabilidade em:
+
+  #alternativas(
+    [Lubrificantes, condutores de eletricidade e cátodos de baterias alcalinas.], // a
+    [Ferramentas para riscar ou cortar materiais, lubrificantes e condutores de eletricidade.], // b
+    [Ferramentas para amolar ou polir materiais, brocas odontológicas e condutores de eletricidade.], // c
+    [Lubrificantes, brocas odontológicas, condutores de eletricidade, captadores de radicais livres e cátodos de baterias alcalinas.], // d
+    [Ferramentas para riscar ou cortar materiais, nanoestruturas capazes de transportar drogas com efeito radioterápico e cátodos de baterias alcalinas.], // e
+  )
+]
+
 ///////////////////////
 // Seção de Gabarito //
 ///////////////////////
@@ -469,10 +611,10 @@
     [59], [C], [Gases], [Difícil],
     [61], [B], [Equilíbrio Químico], [Médio],
     [65], [C], [Radioatividade], [Médio],
-    [XX], [Y], [WWWWWWWWW], [ZZZZZ],
-    [XX], [Y], [WWWWWWWWW], [ZZZZZ],
-    [XX], [Y], [WWWWWWWWW], [ZZZZZ],
-    [XX], [Y], [WWWWWWWWW], [ZZZZZ],
+    [74], [C], [Forças Intermoleculares], [Médio],
+    [75], [E], [Química Orgânica: Reações Orgânicas], [Médio],
+    [79], [A], [Estequiometria], [Médio],
+    [81], [A], [Atomística], [Fácil],
     [XX], [Y], [WWWWWWWWW], [ZZZZZ],
     [XX], [Y], [WWWWWWWWW], [ZZZZZ],
     [XX], [Y], [WWWWWWWWW], [ZZZZZ],
