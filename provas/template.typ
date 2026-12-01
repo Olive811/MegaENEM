@@ -5,7 +5,7 @@
   numero: 00,
   prova: "ENEM",
   ano: 2013,
-  caderno: "Branco",
+  caderno: "Azul",
   dia: 1,
   conteudo: "Conteúdo",
   nova-pagina: true,
@@ -72,3 +72,4 @@
 
 // simbolos
 // meia-risca: –
+// l cursivo: ℓ

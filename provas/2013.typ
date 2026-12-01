@@ -13,7 +13,7 @@
   numero: 46,
   prova: "ENEM",
   ano: 2013,
-  caderno: "Branco",
+  caderno: "Azul",
   dia: 1,
   conteudo: "Eletroquímica",
   nova-pagina: false,
@@ -54,22 +54,205 @@
   macroarea: "Natureza",
   disciplina: "Química",
   nivel: "Médio",
-  numero: 00,
+  numero: 47,
   prova: "ENEM",
   ano: 2013,
-  caderno: "Branco",
+  caderno: "Azul",
   dia: 1,
-  conteudo: "Conteúdo",
+  conteudo: "Teoria Atômico Molecular",
   nova-pagina: true,
 )[
-  Enunciado_da_questao
+  O brasileiro consome em média 500 miligramas de cálcio por dia, quando a quantidade recomendada é o dobro. Uma alimentação balanceada é a melhor decisão para evitar problemas no futuro, como a osteoporose, uma doença que atinge os ossos. Ela se caracteriza pela diminuição substancial de massa óssea, tornando os ossos frágeis e mais suscetíveis a fraturas.
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) Disponível em: www.anvisa.gov.br. Acesso em: 1 ago. 2012 (adaptado).
+    ]
+  ]  
+
+  Considerando-se o valor de $"6"$ × $"10"^23$ $"mol"^"–1"$ para a constante de Avogadro e a massa molar do cálcio igual a 40 g/mol, qual a quantidade mínima diária de átomos de cálcio a ser ingerida para que uma pessoa supra suas necessidades?
 
   #alternativas(
-    [], // a
-    [], // b
-    [], // c
-    [], // d
-    [], // e
+    [$"7,5"$ × $"10"^21$], // a
+    [$"1,5"$ × $"10"^22$], // b
+    [$"7,5"$ × $"10"^23$], // c
+    [$"1,5"$ × $"10"^25$], // d
+    [$"4,8"$ × $"10"^25$], // e
+  )
+]
+
+// Questão 49
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 49,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Radioatividade: Meia-vida",
+  nova-pagina: true,
+)[
+  Glicose marcada com nuclídeos de carbono-11 é utilizada na medicina para se obter imagens tridimensionais do cérebro, por meio de tomografia de emissão de pósitrons. A desintegração do carbono-11 gera um pósitron, com tempo de meia-vida de 20,4 min, de acordo com a equação da reação nuclear:
+
+  #align(center)[
+    #image(
+      "imagens/2013/q49_2013.png",
+      width: 60%
+    )
+  ]
+
+  A partir da injeção de glicose marcada com esse nuclídeo, o tempo de aquisição de uma imagem de tomografia é de cinco meias-vidas.
+
+  Considerando que o medicamento contém 1,00 g do carbono-11, a massa, em miligramas, do nuclídeo restante, após a aquisição da imagem, é mais próxima de
+
+  #alternativas(
+    [0,200.], // a
+    [0,969.], // b
+    [9,80.], // c
+    [31,3.], // d
+    [200.], // e
+  )
+]
+
+// Questão 51
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 51,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Ambiental",
+  nova-pagina: true,
+)[
+  Química Verde pode ser definida como a criação, o desenvolvimento e a aplicação de produtos e processos químicos para reduzir ou eliminar o uso e a geração de substâncias nocivas à saúde humana e ao ambiente. Sabe-se que algumas fontes energéticas desenvolvidas pelo homem exercem, ou têm potencial para exercer, em algum nível, impactos ambientais negativos.
+
+  #align(right)[
+    #text(size: 8pt)[
+      CORRÊA, A. G.; ZUIN, V. G. (Orgs.). *Química Verde*: fundamentos e aplicações.  São Carlos: EdUFSCar, 2009.
+    ]
+  ]  
+
+  À luz da Química Verde, métodos devem ser desenvolvidos para eliminar ou reduzir a poluição do ar causada especialmente pelas:
+
+  #alternativas(
+    [hidrelétricas.], // a
+    [termelétricas.], // b
+    [usinas geotérmicas.], // c
+    [fontes de energia solar.], // d
+    [fontes de energia eólica.], // e
+  )
+]
+
+// Questão 54
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Difícil",
+  numero: 54,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Orgânica: Reações Orgânicas",
+  nova-pagina: true,
+)[
+  O uso de embalagens plásticas descartáveis vem crescendo em todo o mundo, juntamente com o problema ambiental gerado por seu descarte inapropriado. O politereftalato de etileno (PET), cuja estrutura é mostrada, tem sido muito utilizado na indústria de refrigerantes e pode ser reciclado e reutilizado. Uma das opções possíveis envolve a produção de matérias-primas, como o etilenoglicol (1,2-etanodiol), a partir de objetos compostos de PET pós-consumo.
+
+  // Imagem
+
+  #align(center)[
+    #image(
+      "imagens/2013/q54_2013.png",
+      width: 100%
+    )
+  ]
+
+  // Referências
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) Disponível em: www.abipet.org.br. Acesso em: 27 fev. 2012 (adaptado). 
+    ]
+  ]  
+
+  Com base nas informações do texto, uma alternativa para a obtenção de etilenoglicol a partir do PET é a:
+
+  #alternativas(
+    [solubilização dos objetos.], // a
+    [combustão dos objetos.], // b
+    [trituração dos objetos.], // c
+    [hidrólise dos objetos.], // d
+    [fusão dos objetos.], // e
+  )
+]
+
+// Questao 58
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Difícil",
+  numero: 58,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Orgânica: Isomeria",
+  nova-pagina: true,
+)[
+  O citral, substância de odor fortemente cítrico, é obtido a partir de algumas plantas como o capim-limão, cujo óleo essencial possui aproximadamente 80%, em massa, da substância. Uma de suas aplicações é na fabricação de produtos que atraem abelhas, especialmente do gênero Apis, pois seu cheiro é semelhante a um dos feromônios liberados por elas. Sua fórmula molecular é $"C"_10"H"_16"O"$, com uma cadeia alifática de oito carbonos, duas insaturações, nos carbonos 2 e 6; e dois grupos substituintes metila, nos carbonos 3 e 7. O citral possui dois isômeros geométricos, sendo o trans o que mais contribui para o forte odor.
+
+  Para que se consiga atrair um maior número de abelhas para uma determinada região, a molécula que deve estar presente em alta concentração no produto a ser utilizado é:
+
+  #alternativas(
+    [
+      #align(left)[
+        #image(
+          "imagens/2013/q58_2013_a.png",
+          width: 35%
+        )
+      ]
+    ], // a
+    [
+      #align(left)[
+        #image(
+          "imagens/2013/q58_2013_b.png",
+          width: 35%
+        )
+      ]
+    ], // b
+    [
+      #align(left)[
+        #image(
+          "imagens/2013/q58_2013_c.png",
+          width: 35%
+        )
+      ]
+    ], // c
+    [
+      #align(left)[
+        #image(
+          "imagens/2013/q58_2013_d.png",
+          width: 35%
+        )
+      ]
+    ], // d
+    [
+      #align(left)[
+        #image(
+          "imagens/2013/q58_2013_e.png",
+          width: 35%
+        )
+      ]
+    ], // e
   )
 ]
 
@@ -94,13 +277,13 @@
       else { rgb("#fafafa") },
     table.header[*Questao*][*Resposta*][*Conteúdo*][*Dificuldade*],
     [46], [B], [Eletroquímica], [Muito Difícil],
-    [47], [Y], [Teoria Atômico Molecular], [Médio],
-    [49], [Y], [Radioatividade], [Médio],
-    [51], [Y], [Química Ambiental], [Fácil],
-    [54], [Y], [Química Orgânica: Reações Orgânicas], [Difícil],
-    [58], [Y], [Química Orgânica: Isomeria], [Muito Difícil],
+    [47], [B], [Teoria Atômico Molecular], [Médio],
+    [49], [D], [Radioatividade], [Médio],
+    [51], [B], [Química Ambiental], [Fácil],
+    [54], [D], [Química Orgânica: Reações Orgânicas], [Difícil],
+    [58], [A], [Química Orgânica: Isomeria], [Muito Difícil],
     [64], [Y], [Equilíbrio Químico], [Muito Difícil],
-    [68], [Y], [Química Orgânica: Funções Orgãnicas], [ZZZZZ],
+    [68], [Y], [Química Orgânica: Funções Orgãnicas], [Difícil],
     [69], [Y], [Química Inorgânica], [Médio],
     [71], [Y], [Soluções], [Difícil],
     [74], [Y], [Eletroquímica], [Muito Difícil],
