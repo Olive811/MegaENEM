@@ -482,6 +482,39 @@
   )
 ]
 
+// Questao 77
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Difícil",
+  numero: 77,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Estequiometria",
+  nova-pagina: true,
+)[
+  A produção de aço envolve o aquecimento do minério de ferro, junto com carvão (carbono) e ar atmosférico em uma série de reações de oxirredução. O produto é chamado de ferro-gusa e contém cerca de 3,3% de carbono. Uma forma de eliminar o excesso de carbono é a oxidação a partir do aquecimento do ferro-gusa com gás oxigênio puro. Os dois principais produtos formados são aço doce (liga de ferro com teor de 0,3% de carbono restante) e gás carbônico. As massas molares aproximadas dos elementos carbono e oxigênio são, respectivamente, 12 g/mol e 16 g/mol.
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) LEE, J. D. *Química Inorgânica não tão concisa.* São Paulo: Edgard Blucher, 1999 (adaptado).
+    ]
+  ]  
+
+  Considerando que um forno foi alimentado com 2,5 toneladas de ferro-gusa, a massa de gás carbônico formada, em quilogramas, na produção de aço doce, é mais próxima de
+
+  #alternativas(
+    [28.], // a
+    [75.], // b
+    [175.], // c
+    [275.], // d
+    [303.], // e
+  )
+]
+
 ///////////////////////
 // Seção de Gabarito //
 ///////////////////////
@@ -513,7 +546,7 @@
     [69], [E], [Química Inorgânica], [Médio],
     [71], [D], [Soluções], [Difícil],
     [74], [C], [Eletroquímica], [Muito Difícil],
-    [77], [Y], [Estequiometria], [Muito Difícil],
+    [77], [D], [Estequiometria], [Muito Difícil],
     [81], [Y], [Separação de Misturas], [Médio],
     [86], [Y], [Forças Intermoleculares], [Muito Difícil],
     [90], [Y], [Química Orgânica: Hidrocarbonetos], [Muito Fácil],
