@@ -256,6 +256,232 @@
   )
 ]
 
+// Questão 64
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Difícil",
+  numero: 64,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Equilíbrio Químico",
+  nova-pagina: true,
+)[
+  Uma das etapas do tratamento da água é a desinfecção, sendo a cloração o método mais empregado. Esse método consiste na dissolução do gás cloro numa solução sob pressão e sua aplicação na água a ser desinfectada. As equações das reações químicas envolvidas são:
+
+  $
+    "Cℓ"_2"(g)"
+    + "2 H"_2"O""(l)"
+    harpoons.rtlb
+    "HCℓO""(aq)"
+    + "H"_3"O"^+"(aq)"
+    + "Cℓ"^–
+  $
+
+  $
+    "HCℓO""(aq)"
+    + "H"_2"O""(l)"
+    harpoons.rtlb
+    "H"_3"O"^+"(aq)"
+    + "CℓO"^–
+    "       pK"_"a" = "– log K"_a = "7,53"
+  $
+
+  A ação desinfetante é controlada pelo ácido hipocloroso, que possui um potencial de desinfecção cerca de 80 vezes superior ao ânion hipoclorito. O pH do meio é importante, porque influencia na extensão com que o ácido hipocloroso se ioniza.
+
+  Para que a desinfecção seja mais efetiva, o pH da água a ser tratada deve estar mais próximo de 
+
+  #alternativas(
+    [0.], // a
+    [5.], // b
+    [7.], // c
+    [9.], // d
+    [14.], // e
+  )
+]
+
+// Questão 68
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Difícil",
+  numero: 68,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Orgânica: Funções Orgânicas",
+  nova-pagina: true,
+)[
+  O glifosato (C3H8NO5P) é um herbicida pertencente ao grupo químico das glicinas, classificado como não seletivo. Esse composto possui os grupos funcionais carboxilato, amino e fosfonato. A degradação do glifosato no solo é muito rápida e realizada por grande variedade de microrganismos, que usam o produto como fonte de energia e fósforo. Os produtos da degradação são o ácido aminometilfosfônico (AMPA) e o N-metilglicina (sarcosina):
+
+  // Imagem
+
+  #align(center)[
+    #image(
+      "imagens/2013/q68_2013.png",
+      width: 100%
+    )
+  ]
+
+  // Referências
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) AMARANTE JR., O. P. et al. *Química Nova*, São Paulo, v. 25, n. 3, 2002 (adaptado).
+    ]
+  ]  
+
+  A partir do texto e dos produtos de degradação apresentados, a estrutura química que representa o glifosato é:
+
+  #alternativas(
+    [
+      #align(left)[
+        #image(
+          "imagens/2013/q68_2013_a.png",
+          width: 40%
+        )
+      ]
+    ], // a
+    [
+      #align(left)[
+        #image(
+          "imagens/2013/q68_2013_b.png",
+          width: 40%
+        )
+      ]
+    ], // b
+    [
+      #align(left)[
+        #image(
+          "imagens/2013/q68_2013_c.png",
+          width: 40%
+        )
+      ]
+    ], // c
+    [
+      #align(left)[
+        #image(
+          "imagens/2013/q68_2013_d.png",
+          width: 40%
+        )
+      ]
+    ], // d
+    [
+      #align(left)[
+        #image(
+          "imagens/2013/q68_2013_e.png",
+          width: 40%
+        )
+      ]
+    ], // e
+  )
+]
+
+// Questão 69
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 69,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Inorgânica",
+  nova-pagina: true,
+)[
+  A formação frequente de grandes volumes de pirita ($"FeS"_2$) em uma variedade de depósitos minerais favorece a formação de soluções ácidas ferruginosas, conhecidas como “drenagem ácida de minas”. Esse fenômeno tem sido bastante pesquisado pelos cientistas e representa uma grande preocupação entre os impactos da mineração no ambiente.
+
+  Em contato com oxigênio, a 25 °C, a pirita sofre reação, de acordo com a equação química:
+
+  $
+    "4 FeS"_2"(s)"
+    + "15 O"_2"(g)"
+    + "2 H"_2"O(l)"
+    stretch(->)^"          "
+    "2 Fe"_2"(SO"_4")"_3"(aq)"
+    + "2 H"_2"SO"_4"(aq)"
+  $
+
+  Para corrigir os problemas ambientais causados por essa drenagem, a substância mais recomendada a ser adicionada ao meio é o
+
+  #alternativas(
+    [sulfeto de sódio.], // a
+    [cloreto de amônio.], // b
+    [dióxido de enxofre.], // c
+    [dióxido de carbono.], // d
+    [carbonato de cálcio.], // e
+  )
+]
+
+// Questão 71
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Difícil",
+  numero: 71,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Soluções",
+  nova-pagina: true,
+)[
+  A varfarina é um fármaco que diminui a agregação plaquetária, e por isso é utilizada como anticoagulante, desde que esteja presente no plasma, com uma concentração superior a 1,0 mg/L. Entretanto, concentrações plasmáticas superiores a 4,0 mg/L podem desencadear hemorragias. As moléculas desse fármaco ficam retidas no espaço intravascular e dissolvidas exclusivamente no plasma, que representa aproximadamente 60% do sangue em volume. Em um medicamento, a varfarina é administrada por via intravenosa na forma de solução aquosa, com concentração de 3,0 mg/mL.
+
+  Um indivíduo adulto, com volume sanguíneo total de 5,0 L, será submetido a um tratamento com solução injetável desse medicamento.
+
+  Qual é o máximo volume da solução do medicamento que pode ser administrado a esse indivíduo, pela via intravenosa, de maneira que não ocorram hemorragias causadas pelo anticoagulante?
+
+  #alternativas(
+    [1,0 mL], // a
+    [1,7 mL], // b
+    [2,7 mL], // c
+    [4,0 mL], // d
+    [6,7 mL], // e
+  )
+]
+
+// Questão 74
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Difícil",
+  numero: 74,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Eletroquímica",
+  nova-pagina: true,
+)[
+  Eu também podia decompor a água, se fosse salgada ou acidulada, usando a pilha de Daniell como fonte de força. Lembro o prazer extraordinário que sentia ao decompor um pouco de água em uma taça para ovos quentes, vendo-a separar-se em seus elementos, o oxigênio em um eletrodo, o hidrogênio no outro. A eletricidade de uma pilha de 1 volt parecia tão fraca, e no entanto, podia ser suficiente para desfazer um composto químico, a água…
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) SACKS, O. *Tio Tungstênio:* memórias de uma infância química. São Paulo: Cia. das Letras, 2002.
+    ]
+  ]  
+
+  O fragmento do romance de Oliver Sacks relata a separação dos elementos que compõem a água. O princípio do método apresentado é utilizado industrialmente na
+
+  #alternativas(
+    [obtenção de ouro a partir de pepitas.], // a
+    [obtenção de calcário a partir de rochas.], // b
+    [obtenção de alumínio a partir da bauxita.], // c
+    [obtenção de ferro a partir de seus óxidos.], // d
+    [obtenção de amônia a partir de hidrogênio e nitrogênio.], // e
+  )
+]
+
 ///////////////////////
 // Seção de Gabarito //
 ///////////////////////
@@ -282,11 +508,11 @@
     [51], [B], [Química Ambiental], [Fácil],
     [54], [D], [Química Orgânica: Reações Orgânicas], [Difícil],
     [58], [A], [Química Orgânica: Isomeria], [Muito Difícil],
-    [64], [Y], [Equilíbrio Químico], [Muito Difícil],
-    [68], [Y], [Química Orgânica: Funções Orgãnicas], [Difícil],
-    [69], [Y], [Química Inorgânica], [Médio],
-    [71], [Y], [Soluções], [Difícil],
-    [74], [Y], [Eletroquímica], [Muito Difícil],
+    [64], [B], [Equilíbrio Químico], [Muito Difícil],
+    [68], [B], [Química Orgânica: Funções Orgãnicas], [Difícil],
+    [69], [E], [Química Inorgânica], [Médio],
+    [71], [D], [Soluções], [Difícil],
+    [74], [C], [Eletroquímica], [Muito Difícil],
     [77], [Y], [Estequiometria], [Muito Difícil],
     [81], [Y], [Separação de Misturas], [Médio],
     [86], [Y], [Forças Intermoleculares], [Muito Difícil],
