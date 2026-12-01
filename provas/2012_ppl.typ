@@ -586,6 +586,85 @@
   )
 ]
 
+// Questão 85
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 85,
+  prova: "ENEM PPL",
+  ano: 2012,
+  caderno: "Branco",
+  dia: 1,
+  conteudo: "Química Orgânica: Hidrocarbonetos",
+  nova-pagina: true,
+)[
+  Motores a combustão interna apresentam melhor rendimento quando podem ser adotadas taxas de compressão mais altas nas suas câmaras de combustão, sem que o combustível sofra ignição espontânea. Combustíveis com maiores índices de resistência à compressão, ou seja, maior octanagem, estão associados a compostos com cadeias carbônicas menores, com maior número de ramificações e com ramificações mais afastadas das extremidades da cadeia. Adota-se como valor padrão de 100% de octanagem o isômero do octano mais resistente à compressão.
+
+  Com base nas informações do texto, qual dentre os isômeros seguintes seria esse composto?
+
+  #alternativas(
+    [n-octano.], // a
+    [2,4-dimetil-hexano.], // b
+    [2-metil-heptano.], // c
+    [2,5-dimetil-hexano.], // d
+    [2,2,4-trimetilpentano.], // e
+  )
+]
+
+// Questão 87
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 87,
+  prova: "ENEM PPL",
+  ano: 2012,
+  caderno: "Branco",
+  dia: 1,
+  conteudo: "Química Inorgânica: Funções Inorgânicas",
+  nova-pagina: true,
+)[
+  Ácido muriático (ou ácido clorídrico comercial) é bastante utilizado na limpeza pesada de pisos para remoção de resíduos de cimento, por exemplo. Sua aplicação em resíduos contendo quantidades apreciáveis de $"CaCO"_3$ resulta na liberação de um gás. Considerando a ampla utilização desse ácido por profissionais da área de limpeza, torna-se importante conhecer os produtos formados durante seu uso.
+
+  A fórmula do gás citado no texto e um teste que pode ser realizado para confirmar sua presença são, respectivamente:
+
+  #alternativas(
+    [$"CO"_2$ e borbulhá-lo em solução de $"KCℓ"$], // a
+    [$"CO"_2$ e borbulhá-lo em solução de $"HNO"_3$], // b
+    [$"H"_2$ e borbulhá-lo em solução de $"NaOH"$], // c
+    [$"H"_2$ e borbulhá-lo em solução de $"H"_2"SO"_4$], // d
+    [$"CO"_2$ e borbulhá-lo em solução $"Ba(OH)"_2$], // e
+  )
+]
+
+// Questão 90
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Fácil",
+  numero: 90,
+  prova: "ENEM PPL",
+  ano: 2012,
+  caderno: "Branco",
+  dia: 1,
+  conteudo: "Termoquímica: calorimetria",
+  nova-pagina: true,
+)[
+  Em um centro de pesquisa de alimentos, um técnico efetuou a determinação do valor calórico de determinados alimentos da seguinte forma: colocou uma massa conhecida de água em um recipiente termicamente isolado. Em seguida, dentro desse recipiente, foi queimada uma determinada massa do alimento. Como o calor liberado por essa queima é fornecido para a água, o técnico calculou a quantidade de calor que cada grama do alimento libera. Para a realização desse teste, qual aparelho de medida é essencial? 
+
+  #alternativas(
+    [Cronômetro.], // a
+    [Dinamômetro.], // b
+    [Termômetro.], // c
+    [Radiômetro.], // d
+    [Potenciômetro.], // e
+  )
+]
+
 ///////////////////////
 // Seção de Gabarito //
 ///////////////////////
@@ -615,8 +694,8 @@
     [75], [E], [Química Orgânica: Reações Orgânicas], [Médio],
     [79], [A], [Estequiometria], [Médio],
     [81], [A], [Atomística], [Fácil],
-    [XX], [Y], [WWWWWWWWW], [ZZZZZ],
-    [XX], [Y], [WWWWWWWWW], [ZZZZZ],
-    [XX], [Y], [WWWWWWWWW], [ZZZZZ],
+    [85], [E], [Química Orgânica: Hidrocarbonetos], [Médio],
+    [87], [E], [Química Inorgânica: Funções Inorgânicas], [Médio],
+    [90], [C], [Termoquímica], [Fácil],
   )
 ]
