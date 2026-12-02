@@ -515,6 +515,121 @@
   )
 ]
 
+// Questão 81
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 81,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Separação de Misturas",
+  nova-pagina: true,
+)[
+  Entre as substâncias usadas para o tratamento de água está o sulfato de alumínio que, em meio alcalino, forma partículas em suspensão na água, às quais as impurezas presentes no meio se aderem.
+
+  O método de separação comumente usado para retirar o sulfato de alumínio com as impurezas aderidas é a
+
+  #alternativas(
+    [flotação.], // a
+    [levigação.], // b
+    [ventilação.], // c
+    [peneiração.], // d
+    [centrifugação.], // e
+  )
+]
+
+// Questão 86
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Difícil",
+  numero: 86,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Forças Intermoleculares",
+  nova-pagina: true,
+)[
+  As fraldas descartáveis que contêm o polímero poliacrilato de sódio (1) são mais eficientes na retenção de água que as fraldas de pano convencionais, constituídas de fibras de celulose (2).
+
+  // Imagem
+
+  #align(center)[
+    #image(
+      "imagens/2013/q86_2013.png",
+      width: 80%
+    )
+  ]
+
+  // Referências
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) CURI, D. *Química Nova na Escola*, São Paulo, n. 23, maio 2006 (adaptado).
+    ]
+  ]  
+
+  A maior eficiência dessas fraldas descartáveis, em relação às de pano, deve-se às
+
+  #alternativas(
+    [interações dipolo-dipolo mais fortes entre o poliacrilato e a água, em relação às ligações de hidrogênio entre a celulose e as moléculas de água.], // a
+    [interações íon-íon mais fortes entre o poliacrilato e as moléculas de água, em relação às ligações de hidrogênio entre a celulose e as moléculas de água.], // b
+    [ligações de hidrogênio mais fortes entre o poliacrilato e a água, em relação às interações íon-dipolo entre a celulose e as moléculas de água.], // c
+    [ligações de hidrogênio mais fortes entre o poliacrilato e as moléculas de água, em relação às interações dipolo induzido-dipolo induzido entre a celulose e as moléculas de água.], // d
+    [interações íon-dipolo mais fortes entre o poliacrilato e as moléculas de água, em relação às ligações de hidrogênio entre a celulose e as moléculas de água.], // e
+  )
+]
+
+// Questão 90
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Fácil",
+  numero: 90,
+  prova: "ENEM",
+  ano: 2013,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Orgânica: Hidrocarbonetos",
+  nova-pagina: true,
+)[
+  As moléculas de nanoputians lembram figuras humanas e foram criadas para estimular o interesse de jovens na compreensão da linguagem expressa em fórmulas estruturais, muito usadas em química orgânica. Um exemplo é o NanoKid, representado na figura:
+
+  // Imagem
+
+  #align(center)[
+    #image(
+      "imagens/2013/q90_2013.png",
+      width: 45%
+    )
+  ]
+
+  // Referências
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(5em) CHANTEAU, S. H.; TOUR, J. M. *The Journal of Organic Chemistry*, v. 68, n. 23, 2003 (adaptado).
+    ]
+  ]  
+
+  Em que parte do corpo do NanoKid existe carbono quaternário?
+
+  #alternativas(
+    [Mãos.], // a
+    [Cabeça.], // b
+    [Tórax.], // c
+    [Abdômen.], // d
+    [Pés.], // e
+  )
+]
+
 ///////////////////////
 // Seção de Gabarito //
 ///////////////////////
@@ -547,8 +662,8 @@
     [71], [D], [Soluções], [Difícil],
     [74], [C], [Eletroquímica], [Muito Difícil],
     [77], [D], [Estequiometria], [Muito Difícil],
-    [81], [Y], [Separação de Misturas], [Médio],
-    [86], [Y], [Forças Intermoleculares], [Muito Difícil],
-    [90], [Y], [Química Orgânica: Hidrocarbonetos], [Muito Fácil],
+    [81], [A], [Separação de Misturas], [Médio],
+    [86], [E], [Forças Intermoleculares], [Muito Difícil],
+    [90], [A], [Química Orgânica: Hidrocarbonetos], [Muito Fácil],
   )
 ]
