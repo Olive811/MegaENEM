@@ -3,9 +3,9 @@
   disciplina: "Química",
   nivel: "Médio",
   numero: 00,
-  prova: "ENEM PPL",
-  ano: 2013,
-  caderno: "Branco",
+  prova: "ENEM",
+  ano: 2014,
+  caderno: "Azul",
   dia: 1,
   conteudo: "Conteúdo",
   nova-pagina: true,
@@ -73,3 +73,6 @@
 // simbolos
 // meia-risca: –
 // l cursivo: ℓ
+// alfa: α
+// beta: β
+// gama: γ
