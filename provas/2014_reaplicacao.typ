@@ -2,6 +2,6 @@
 
 #show: config
 
-#secao-ano("ENEM 2014 Reaplicação")
+#secao-ano("ENEM 2014 Terceira Aplicação")
 
 // Questão 
