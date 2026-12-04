@@ -45,3 +45,4 @@
 // 2014
 #include "provas/2014.typ"
 #include "provas/2014_ppl.typ"
+#include "provas/2014_reaplicacao.typ"
