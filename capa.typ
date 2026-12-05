@@ -89,7 +89,7 @@
     fill: rgb("#F4F7F9"),
   )[
     #text(size: 10pt, fill: azul)[
-      Compilação de todas as questões de Química do ENEM (normal e PPL) desde 2009 até 2026 e categorização por conteúdo
+      Compilação de todas as questões de Química do ENEM (normal e PPL/Reaplicações) desde 2009 até 2026 e categorização por conteúdo e dificuldade.
     ]
   ]
 ]
@@ -107,16 +107,18 @@
   #v(0.2cm)
 
   #text(size: 12pt, fill: cinza)[
-    Atualizado em 10 de novembro de 2026
+    Atualizado em 5 de dezembro de 2026
   ]
 
-  #v(0.5cm)
+  #v(0.3cm)
 
   #line(length: 65%, stroke: 0.8pt + verde)
 
   #v(0.3cm)
 
   #text(size: 11.5pt, fill: cinza)[
-    _Omnis sapientia a Domino Deo est et cum illo fuit semper et est ante aevum._ - Ecclesiasticus I, 1
+    _Omnis sapientia a Domino Deo est et cum illo fuit semper et est ante aevum._ 
+    
+    Ecclesiasticus I, 1
   ]
 ]
