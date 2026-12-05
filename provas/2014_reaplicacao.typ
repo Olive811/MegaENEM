@@ -16,7 +16,7 @@
   caderno: "Branco",
   dia: 1,
   conteudo: "Química Orgânica: Polímeros",
-  nova-pagina: true,
+  nova-pagina: false,
 )[
   Alguns materiais poliméricos não podem ser utilizados para a produção de certos tipos de artefatos, seja por limitações das propriedades mecânicas, seja pela facilidade com que sofrem degradação, gerando subprodutos indesejáveis para aquela aplicação. Torna-se importante, então, a fiscalização, para determinar a natureza do polímero utilizado na fabricação do artefato. Um dos métodos possíveis baseia-se na decomposição do polímero para a geração dos monômeros que lhe deram origem. 
   
