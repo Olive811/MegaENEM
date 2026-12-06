@@ -3,7 +3,7 @@
   disciplina: "Química",
   nivel: "Médio",
   numero: 00,
-  prova: "ENEM Terceira Reaplicação",
+  prova: "ENEM 3ª Reaplicação",
   ano: 2014,
   caderno: "Branco",
   dia: 1,
