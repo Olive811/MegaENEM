@@ -38,6 +38,17 @@
   ]
 ]  
 
+// Imagem JXL
+
+#import "@preview/jxl-loader:0.5.1": image-jxl
+
+#align(center)[
+  #image-jxl(
+    path("imagens/2015_ppl/q68_2015_ppl.jxl"),
+    width: 80%
+  )
+]
+
 ///////////////////////
 // Seção de Gabarito //
 ///////////////////////
