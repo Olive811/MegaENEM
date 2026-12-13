@@ -50,3 +50,8 @@
 // 2015
 #include "provas/2015.typ"
 #include "provas/2015_ppl.typ"
+
+// 2016
+#include "provas/2016.typ"
+#include "provas/2016_2_apl.typ"
+#include "provas/2016_ppl.typ"
