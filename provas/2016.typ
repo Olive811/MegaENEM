@@ -412,6 +412,311 @@ Biocélulas combustíveis são uma alternativa tecnológica para substituição 
   )
 ]
 
+// Questão 68
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 68,
+  prova: "ENEM",
+  ano: 2016,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Soluções",
+  nova-pagina: true,
+)[
+  Para cada litro de etanol produzido em uma indústria de cana-de-açúcar são gerados cerca de 18 L de vinhaça que é utilizada na irrigação das plantações de cana-de-açúcar, já que contém teores médios de nutrientes N, P e K iguais a 357 mg/L, 60 mg/L e 2 034 mg/L, respectivamente.
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(11em)  SILVA, M. A. S.; GRIEBELER, N. P.; BORGES, L. C. Uso de vinhaça e impactos nas propriedades do solo e lençol freático. *Revista Brasileira de Engenharia  Agrícola e Ambiental*, n. 1, 2007 (adaptado).
+    ]
+  ]  
+
+  Na produção de 27 000 L de etanol, a quantidade total de fósforo, em kg, disponível na vinhaça será mais próxima de
+
+  #alternativas(
+    [1.], // a
+    [29.], // b
+    [60.], // c
+    [170.], // d
+    [1 000.], // e
+  )
+]
+
+// Questão 70
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Difícil",
+  numero: 70,
+  prova: "ENEM",
+  ano: 2016,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Radioatividade",
+  nova-pagina: true,
+)[
+  Pesquisadores recuperaram DNA de ossos de mamute (Mammuthus primigenius) encontrados na Sibéria, que tiveram sua idade de cerca de 28 mil anos confirmada pela técnica do carbono-14.
+
+  #align(right)[
+    #text(size: 8pt)[
+      FAPESP. *DNA de mamute é revelado.* Disponível em: http://agencia.fapesp.br. Acesso em: 13 ago. 2012 (adaptado).
+    ]
+  ] 
+ 
+  A técnica de datação apresentada no texto só é possível devido à
+
+  #alternativas(
+    [proporção conhecida entre carbono-14 e carbono-12 na atmosfera ao longo dos anos.], // a
+    [decomposição de todo o carbono-12 presente no organismo após a morte.], // b
+    [fixação maior do carbono-14 nos tecidos de organismos após a morte.], // c
+    [emissão de carbono-12 pelos tecidos de organismos após a morte.], // d
+    [transformação do carbono-12 em carbono-14 ao longo dos anos.], // e
+  )
+]
+
+// Questão 72
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Difícil",
+  numero: 72,
+  prova: "ENEM",
+  ano: 2016,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Separação de Misturas",
+  nova-pagina: true,
+)[
+  Uma pessoa é responsável pela manutenção de uma sauna úmida. Todos os dias cumpre o mesmo ritual: colhe folhas de capim-cidreira e algumas folhas de eucalipto. Em seguida, coloca as folhas na saída do vapor da sauna, aromatizando-a, conforme representado na figura.
+
+  #align(center)[
+    #image(
+      "imagens/2016/q72_2016.png",
+      width: 80%
+    )
+  ]
+
+  Qual processo de separação é responsável pela aromatização promovida?
+
+  #alternativas(
+    [Filtração simples.], // a
+    [Destilação simples.], // b
+    [Extração por arraste.], // c
+    [Sublimação fracionada.], // d
+    [Decantação sólido-líquido.], // e
+  )
+]
+
+// Questão 76
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Difícil",
+  numero: 76,
+  prova: "ENEM",
+  ano: 2016,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Orgânica: Reações Orgânicas",
+  nova-pagina: true,
+)[
+  Nucleófilos (Nu#super[−]) são bases de Lewis que reagem com haletos de alquila, por meio de uma reação chamada substituição nucleofílica (S#sub[N]), como mostrado no esquema:
+
+  #align(right)[
+    R—X + Nu#super[−] #sym.arrow.r.long R—Nu + X#super[−]
+    #h(4em)
+    (R = grupo alquila e X = halogênio)
+  ]
+  
+  A reação de S#sub[N] entre metóxido de sódio (Nu#super[−]=CH#sub[3]O#super[−]) e brometo de metila fornece um composto orgânico pertencente à função
+
+  #alternativas(
+    [éter.], // a
+    [éster.], // b
+    [álcool.], // c
+    [haleto.], // d
+    [hidrocarboneto.], // e
+  )
+]
+
+// Questão 78
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Muito Difícil",
+  numero: 78,
+  prova: "ENEM",
+  ano: 2016,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Equilíbrio Químico",
+  nova-pagina: true,
+)[
+  Após seu desgaste completo, os pneus podem ser queimados para a geração de energia. Dentre os gases gerados na combustão completa da borracha vulcanizada, alguns são poluentes e provocam a chuva ácida. Para evitar que escapem para a atmosfera, esses gases podem ser borbulhados em uma solução aquosa contendo uma substância adequada. Considere as informações das substâncias listadas no quadro.
+
+  #align(center)[
+    #image(
+      "imagens/2016/q78_2016.png",
+      width: 100%
+    )
+  ]
+
+  Dentre as substâncias listadas no quadro, aquela capaz de remover com maior eficiência os gases poluentes é o(a)
+
+  #alternativas(
+    [fenol.], // a
+    [piridina.], // b
+    [metilamina.], // c
+    [hidrogenofosfato de potássio.], // d
+    [hidrogenosulfato de potássio.], // e
+  )
+]
+
+// Questão 81
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Difícil",
+  numero: 81,
+  prova: "ENEM",
+  ano: 2016,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Forças Intermoleculares | Química Orgânica",
+  nova-pagina: true,
+)[
+  A lipofilia é um dos fatores fundamentais para o planejamento de um fármaco. Ela mede o grau de afinidade que a substância tem com ambientes apolares, podendo ser avaliada por seu coeficiente de partição.hange 2014:  
+
+  #align(center)[
+    #image(
+      "imagens/2016/q81_2016.png",
+      width: 80%
+    )
+  ]
+
+  #align(right)[
+    #text(size: 8pt)[
+      NOGUEIRA, L. J.; MONTANARI, C. A.; DONNICI, C. L. Histórico da evolução da química medicinal e a importância da lipofilia: de Hipócrates e Galeno a Paracelsus e as contribuições de Overton e de Hansch. *Revista Virtual de Química*, n. 3, 2009 (adaptado).
+    ]
+  ] 
+
+  Em relação ao coeficiente de partição da testosterona, as lipofilias dos compostos 1 e 2 são, respectivamente,
+
+  #alternativas(
+    [menor e menor que a lipofilia da testosterona.], // a
+    [menor e maior que a lipofilia da testosterona.], // b
+    [maior e menor que a lipofilia da testosterona.], // c
+    [maior e maior que a lipofilia da testosterona.], // d
+    [menor e igual à lipofilia da testosterona.], // e
+  )
+]
+
+// Questão 85
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Médio",
+  numero: 85,
+  prova: "ENEM",
+  ano: 2016,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Forças Intermoleculares | Química Orgânica",
+  nova-pagina: true,
+)[
+  Os tensoativos são compostos capazes de interagir com substâncias polares e apolares. A parte iônica dos tensoativos interage com substâncias polares, e a parte lipofílica interage com as apolares. A estrutura orgânica de um tensoativo pode ser representada por:
+
+  #align(center)[
+    #image(
+      "imagens/2016/q85_2016.png",
+      width: 100%
+    )
+  ]
+
+  #set text(lang: "pt")
+
+  #let letra(l) = box(
+    circle(inset: 2pt, fill: black)[
+      #text(size: 8pt, weight: "bold", fill: white)[#l]
+    ]
+  )
+
+  #let alt(l, corpo) = stack(
+    dir: ltr,
+    spacing: 6pt,
+    align(horizon, letra(l)),
+    corpo,
+  )
+
+  Esse arranjo é representado esquematicamente por:
+
+  #grid(
+    columns: (1fr,) * 3,
+    gutter: 25pt,
+      alt("A", image("imagens/2016/q85_2016_a.png")),
+      alt("B", image("imagens/2016/q85_2016_b.png")),
+      alt("C", image("imagens/2016/q85_2016_c.png")),
+  )
+
+  #align(center)[
+    #grid(
+      columns: (1fr,) * 2,
+      gutter: 20pt,
+      alt("D", image("imagens/2016/q85_2016_d.png", width: 62%)),
+      alt("E", image("imagens/2016/q85_2016_e.png", width: 62%)),
+    )
+  ]
+]
+
+// Questão 89
+
+#questao(
+  macroarea: "Natureza",
+  disciplina: "Química",
+  nivel: "Fácil",
+  numero: 89,
+  prova: "ENEM",
+  ano: 2016,
+  caderno: "Azul",
+  dia: 1,
+  conteudo: "Química Orgânica: Propriedade dos compostos orgânicos",
+  nova-pagina: true,
+)[
+  O aquecimento de um material por irradiação com micro-ondas ocorre por causa da interação da onda eletromagnética com o dipolo elétrico da molécula. Um importante atributo do aquecimento por micro-ondas é a absorção direta da energia pelo material a ser aquecido. Assim, esse aquecimento é seletivo e dependerá, principalmente, da constante dielétrica e da frequência de relaxação do material. O gráfico mostra a taxa de aquecimento de cinco solventes sob irradiação de micro-ondas.
+
+  #align(center)[
+    #image(
+      "imagens/2016/q89_2016.png",
+      width: 60%
+    )
+  ]
+
+  #align(right)[
+    #text(size: 8pt)[
+      #h(20em) BARBOZA, A. C. R. N. et al. Aquecimento em forno de micro-ondas. Desenvolvimento de alguns conceitos fundamentais. *Química Nova*, n. 6, 2001 (adaptado).
+    ]
+  ]  
+
+  No gráfico, qual solvente apresenta taxa média de aquecimento mais próxima de zero, no intervalo de 0 s a 40 s?
+
+  #alternativas(
+    [H#sub[2]O], // a
+    [CH#sub[3]OH], // b
+    [CH#sub[3]CH#sub[2]OH], // c
+    [CH#sub[3]CH#sub[2]CH#sub[2]OH], // d
+    [CH#sub[3]CH#sub[2]CH#sub[2]CH#sub[2]CH#sub[2]CH#sub[3]], // e
+  )
+]
+
 ///////////////////////
 // Seção de Gabarito //
 ///////////////////////
@@ -442,13 +747,13 @@ Biocélulas combustíveis são uma alternativa tecnológica para substituição 
     [60], [D], [Forças Intermoleculares], [Médio],
     [64], [B], [Eletroquímica], [Difícil],
     [67], [D], [Fisico-química: estados físicos da matéria], [Médio],
-    [68], [Y], [Soluções], [Médio],
-    [70], [Y], [Radioatividade], [Muito Difícil],
-    [72], [Y], [Separação de Misturas], [Difícil],
-    [76], [Y], [Química Orgânica: Reações Orgânicas], [Muito Difícil],
-    [78], [Y], [Equilíbrio Químico], [Muito Difícil],
-    [81], [Y], [Química Orgânica | Forças Intermoleculares], [Difícil],
-    [85], [Y], [Forças Intermoleculares], [Médio],
-    [89], [Y], [Química Orgânica | Forças Intermoleculares], [Fácil],
+    [68], [B], [Soluções], [Médio],
+    [70], [A], [Radioatividade], [Muito Difícil],
+    [72], [C], [Separação de Misturas], [Difícil],
+    [76], [A], [Química Orgânica: Reações Orgânicas], [Muito Difícil],
+    [78], [D], [Equilíbrio Químico], [Muito Difícil],
+    [81], [D], [Química Orgânica | Forças Intermoleculares], [Difícil],
+    [85], [C], [Química Orgânica | Forças Intermoleculares], [Médio],
+    [89], [E], [Química Orgânica | Forças Intermoleculares], [Fácil],
   )
 ]
