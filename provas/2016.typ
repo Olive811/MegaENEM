@@ -724,7 +724,7 @@ Biocélulas combustíveis são uma alternativa tecnológica para substituição 
 
 #align(center)[
   #text(size: 1.5em)[
-    == Gabarito
+    == Gabarito 2016
   ]
   #v(1em)
 
