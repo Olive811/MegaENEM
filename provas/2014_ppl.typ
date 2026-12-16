@@ -574,7 +574,7 @@ Equilíbrio Químico: Hidrólise Salina | pH e pOH",
 
 #align(center)[
   #text(size: 1.5em)[
-    == Gabarito 2014 PPL
+    == *Gabarito:* ENEM 2014 PPL (Caderno Branco)
   ]
   #v(1em)
 

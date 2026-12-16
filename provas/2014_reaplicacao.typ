@@ -537,7 +537,7 @@
 
 #align(center)[
   #text(size: 1.5em)[
-    == Gabarito 2014: 3ª aplicação
+    == *Gabarito:* ENEM 2014 3ª aplicação (Caderno Branco)
   ]
   #v(1em)
 

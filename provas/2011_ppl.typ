@@ -461,7 +461,7 @@
 
 #align(center)[
   #text(size: 1.5em)[
-    == Gabarito 2011 PPL
+    == *Gabarito:* ENEM 2011 PPL (Caderno Branco)
   ]
   #v(1em)
 

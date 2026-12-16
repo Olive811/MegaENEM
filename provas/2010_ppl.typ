@@ -587,7 +587,7 @@
 
 #align(center)[
   #text(size: 1.5em)[
-    == Gabarito PPL 2010
+    == *Gabarito:* ENEM 2010 PPL #text(fill: blue)[(Caderno Azul)]
   ]
   #v(1em)
 

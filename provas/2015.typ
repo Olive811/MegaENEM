@@ -591,7 +591,7 @@
 
 #align(center)[
   #text(size: 1.5em)[
-    == Gabarito ENEM 2015
+    == *Gabarito:* ENEM 2015 #text(fill: blue)[(Caderno Azul)]
   ]
   #v(1em)
 

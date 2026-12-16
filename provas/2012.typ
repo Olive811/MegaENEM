@@ -595,7 +595,7 @@ De acordo com as características desse país, a matriz energética de menor imp
 
 #align(center)[
   #text(size: 1.5em)[
-    == Gabarito 2012
+    == *Gabarito:* ENEM 2012 #text(fill: blue)[(Caderno Azul)]
   ]
   #v(1em)
 

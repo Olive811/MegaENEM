@@ -453,7 +453,7 @@
 
 #align(center)[
   #text(size: 1.5em)[
-    == Gabarito 2013 PPL
+    == *Gabarito:* ENEM 2013 PPL (Caderno Branco)
   ]
   #v(1em)
 
