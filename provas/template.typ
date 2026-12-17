@@ -3,10 +3,10 @@
   disciplina: "Química",
   nivel: "Médio",
   numero: 00,
-  prova: "ENEM PPL",
+  prova: "ENEM",
   ano: 2016,
-  caderno: "Branco",
-  dia: 1,
+  caderno: "Azul",
+  dia: 2,
   conteudo: "Conteúdo",
   nova-pagina: true,
 )[
