@@ -476,7 +476,7 @@
 
 #align(center)[
   #text(size: 1.5em)[
-    == *Gabarito:* 2016 2º Aplicação #text(fill: fuchsia)[(Caderno Rosa)]
+    == *Gabarito:* ENEM 2016 2º Apl. #text(fill: fuchsia)[(Caderno Rosa)]
   ]
   #v(1em)
 
