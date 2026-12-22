@@ -576,7 +576,7 @@
 
 #align(center)[
   #text(size: 1.5em)[
-    == Gabarito: ENEM 2017 PPL
+    == Gabarito: ENEM 2017 PPL #text(fill: blue)[(Caderno Azul)]
   ]
   #v(1em)
 

@@ -59,3 +59,7 @@
 // 2017
 #include "provas/2017.typ"
 #include "provas/2017_ppl.typ"
+
+// 2018
+#include "provas/2018.typ"
+#include "provas/2018_ppl.typ"
