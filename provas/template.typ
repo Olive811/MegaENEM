@@ -3,14 +3,14 @@
   disciplina: "Química",
   nivel: "Médio",
   numero: 00,
-  prova: "ENEM PPL",
-  ano: 2017,
+  prova: "ENEM",
+  ano: 2018,
   caderno: "Azul",
   dia: 2,
   conteudo: "Conteúdo",
   nova-pagina: true,
 )[
-  Enunciado_da_questao
+  #h(1em) Enunciado_da_questao
 
   #alternativas(
     [], // a
@@ -87,3 +87,4 @@
 // alfa: α
 // beta: β
 // gama: γ
+// plimsoll: ⦵ \u{29B5}
