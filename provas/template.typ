@@ -83,8 +83,10 @@
 
 // simbolos
 // meia-risca: –
+// Travessão: —
 // l cursivo: ℓ
 // alfa: α
 // beta: β
 // gama: γ
 // plimsoll: ⦵ \u{29B5}
+// Equivalente: ≡ $equiv$

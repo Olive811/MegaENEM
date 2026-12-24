@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" width="800" height="580">
+  <style>
+    .bg { fill: #ffffff; }
+    .header-bg { fill: #d0d0d0; }
+    .border {
+      fill: none;
+      stroke: #1a1a1a;
+      stroke-width: 1.5;
+    }
+    .text {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 28px;
+      fill: #1a1a1a;
+      dominant-baseline: middle;
+    }
+    .header-text {
+      font-weight: bold;
+      text-anchor: middle;
+    }
+    .italic {
+      font-style: italic;
+    }
+    .sub {
+      font-size: 19px;
+      baseline-shift: -25%;
+    }
+    .sup {
+      font-size: 19px;
+      baseline-shift: 35%;
+    }
+    .arrow {
+      fill: none;
+      stroke: #1a1a1a;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .val {
+      text-anchor: middle;
+    }
+  </style>
+
+  
+  <rect x="0" y="0" width="800" height="580" class="bg" />
+
+  
+  <rect x="1" y="1" width="798" height="82" class="header-bg" />
+
+  
+  <g class="border">
+    <rect x="1" y="1" width="798" height="578" />
+    <line x1="648" y1="1" x2="648" y2="579" />
+    <line x1="1" y1="83" x2="799" y2="83" />
+    <line x1="1" y1="166" x2="799" y2="166" />
+    <line x1="1" y1="248" x2="799" y2="248" />
+    <line x1="1" y1="331" x2="799" y2="331" />
+    <line x1="1" y1="414" x2="799" y2="414" />
+    <line x1="1" y1="496" x2="799" y2="496" />
+  </g>
+
+  
+  <text x="324" y="44" class="text header-text">Semirreação de redução</text>
+  <text x="724" y="44" class="text header-text">
+    <tspan class="italic">E</tspan><tspan class="sup">⦵</tspan> (V)
+  </text>
+
+  
+  <text x="342" y="126" class="text" text-anchor="end">
+    2 H<tspan class="sub">2</tspan>O + 2 e<tspan class="sup">−</tspan>
+  </text>
+  <g class="arrow" transform="translate(0, 126)">
+    <line x1="352" y1="0" x2="383" y2="0" />
+    <polyline points="376,-5.5 384,0 376,5.5" />
+  </g>
+  <text x="394" y="126" class="text" text-anchor="start">
+    H<tspan class="sub">2</tspan> + 2 OH<tspan class="sup">−</tspan>
+  </text>
+  <text x="724" y="126" class="text val">−0,83</text>
+
+  
+  <text x="342" y="209" class="text" text-anchor="end">
+    Co(OH)<tspan class="sub">2</tspan> + 2 e<tspan class="sup">−</tspan>
+  </text>
+  <g class="arrow" transform="translate(0, 209)">
+    <line x1="352" y1="0" x2="383" y2="0" />
+    <polyline points="376,-5.5 384,0 376,5.5" />
+  </g>
+  <text x="394" y="209" class="text" text-anchor="start">
+    Co + 2 OH<tspan class="sup">−</tspan>
+  </text>
+  <text x="724" y="209" class="text val">−0,73</text>
+
+  
+  <text x="342" y="291" class="text" text-anchor="end">
+    Cu(OH)<tspan class="sub">2</tspan> + 2 e<tspan class="sup">−</tspan>
+  </text>
+  <g class="arrow" transform="translate(0, 291)">
+    <line x1="352" y1="0" x2="383" y2="0" />
+    <polyline points="376,-5.5 384,0 376,5.5" />
+  </g>
+  <text x="394" y="291" class="text" text-anchor="start">
+    Cu + 2 OH<tspan class="sup">−</tspan>
+  </text>
+  <text x="724" y="291" class="text val">−0,22</text>
+
+  
+  <text x="342" y="374" class="text" text-anchor="end">
+    PbO + H<tspan class="sub">2</tspan>O + 2 e<tspan class="sup">−</tspan>
+  </text>
+  <g class="arrow" transform="translate(0, 374)">
+    <line x1="352" y1="0" x2="383" y2="0" />
+    <polyline points="376,-5.5 384,0 376,5.5" />
+  </g>
+  <text x="394" y="374" class="text" text-anchor="start">
+    Pb + 2 OH<tspan class="sup">−</tspan>
+  </text>
+  <text x="724" y="374" class="text val">−0,58</text>
+
+  
+  <text x="342" y="457" class="text" text-anchor="end">
+    Al(OH)<tspan class="sub">4</tspan><tspan class="sup">−</tspan> + 3 e<tspan class="sup">−</tspan>
+  </text>
+  <g class="arrow" transform="translate(0, 457)">
+    <line x1="352" y1="0" x2="383" y2="0" />
+    <polyline points="376,-5.5 384,0 376,5.5" />
+  </g>
+  <text x="394" y="457" class="text" text-anchor="start">
+    Al + 4 OH<tspan class="sup">−</tspan>
+  </text>
+  <text x="724" y="457" class="text val">−2,33</text>
+
+  
+  <text x="342" y="539" class="text" text-anchor="end">
+    Fe(OH)<tspan class="sub">2</tspan> + 2 e<tspan class="sup">−</tspan>
+  </text>
+  <g class="arrow" transform="translate(0, 539)">
+    <line x1="352" y1="0" x2="383" y2="0" />
+    <polyline points="376,-5.5 384,0 376,5.5" />
+  </g>
+  <text x="394" y="539" class="text" text-anchor="start">
+    Fe + 2 OH<tspan class="sup">−</tspan>
+  </text>
+  <text x="724" y="539" class="text val">−0,88</text>
+</svg>
