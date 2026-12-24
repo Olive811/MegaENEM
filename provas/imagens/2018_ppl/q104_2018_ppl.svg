@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1777" height="152" viewBox="0 0 1777 152">
+  <title>Faixa de cores numerada</title>
+  <rect x="20.5" y="58" width="1741" height="82"
+        fill="none" stroke="#242424" stroke-width="4"/>
+  <path d="M338.5 58 V140
+           M719.5 58 V140
+           M1079.5 58 V140
+           M1341.5 58 V140
+           M1591 58 V140"
+        fill="none" stroke="#242424" stroke-width="4"/>
+
+  <g fill="#202020" font-family="Arial, Helvetica, sans-serif"
+     font-size="40" font-weight="400" text-anchor="middle">
+    <text x="20.5" y="42">1</text>
+    <text x="155" y="42">2</text>
+    <text x="287" y="42">3</text>
+    <text x="419" y="42">4</text>
+    <text x="551" y="42">5</text>
+    <text x="683" y="42">6</text>
+    <text x="815" y="42">7</text>
+    <text x="947" y="42">8</text>
+    <text x="1079" y="42">9</text>
+    <text x="1211" y="42">10</text>
+    <text x="1343" y="42">11</text>
+    <text x="1475" y="42">12</text>
+    <text x="1607" y="42">13</text>
+    <text x="1739" y="42">14</text>
+  </g>
+
+  <g fill="#202020" font-family="Arial, Helvetica, sans-serif"
+     font-size="40" font-weight="400" text-anchor="middle">
+    <text x="178.5" y="109">Vermelho</text>
+    <text x="529" y="109">Rosa</text>
+    <text x="900" y="109">Roxo</text>
+    <text x="1210.5" y="109">Azul</text>
+    <text x="1466" y="109">Verde</text>
+    <text x="1676.5" y="109">Amarelo</text>
+  </g>
+</svg>

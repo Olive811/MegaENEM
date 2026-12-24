@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 992 130" width="992" height="130">
+  <defs>
+    <style>
+      .border {
+        stroke: #333333;
+        stroke-width: 1.5;
+        fill: none;
+      }
+      .header-text {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        fill: #1d1d1b;
+        text-anchor: middle;
+        dominant-baseline: central;
+      }
+      .cell-text {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 28px;
+        font-weight: 400;
+        fill: #1d1d1b;
+        text-anchor: middle;
+        dominant-baseline: central;
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="1" y="1" width="990" height="128" fill="#ffffff" />
+  <rect x="1" y="1" width="180" height="128" fill="#e2e2e2" />
+
+  
+  <rect class="border" x="1" y="1" width="990" height="128" />
+  <line class="border" x1="1" y1="65" x2="991" y2="65" />
+
+  
+  <line class="border" x1="181" y1="1" x2="181" y2="129" />
+  <line class="border" x1="271" y1="1" x2="271" y2="129" />
+  <line class="border" x1="361" y1="1" x2="361" y2="129" />
+  <line class="border" x1="451" y1="1" x2="451" y2="129" />
+  <line class="border" x1="541" y1="1" x2="541" y2="129" />
+  <line class="border" x1="631" y1="1" x2="631" y2="129" />
+  <line class="border" x1="721" y1="1" x2="721" y2="129" />
+  <line class="border" x1="811" y1="1" x2="811" y2="129" />
+  <line class="border" x1="901" y1="1" x2="901" y2="129" />
+
+  
+  <text class="header-text" x="91" y="33">Número</text>
+  <text class="cell-text" x="226" y="33">2</text>
+  <text class="cell-text" x="316" y="33">3</text>
+  <text class="cell-text" x="406" y="33">4</text>
+  <text class="cell-text" x="496" y="33">5</text>
+  <text class="cell-text" x="586" y="33">6</text>
+  <text class="cell-text" x="676" y="33">7</text>
+  <text class="cell-text" x="766" y="33">8</text>
+  <text class="cell-text" x="856" y="33">9</text>
+  <text class="cell-text" x="946" y="33">10</text>
+
+  
+  <text class="header-text" x="91" y="97">log</text>
+  <text class="cell-text" x="226" y="97">0,3</text>
+  <text class="cell-text" x="316" y="97">0,5</text>
+  <text class="cell-text" x="406" y="97">0,6</text>
+  <text class="cell-text" x="496" y="97">0,7</text>
+  <text class="cell-text" x="586" y="97">0,8</text>
+  <text class="cell-text" x="676" y="97">0,85</text>
+  <text class="cell-text" x="766" y="97">0,9</text>
+  <text class="cell-text" x="856" y="97">0,95</text>
+  <text class="cell-text" x="946" y="97">1</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 316" width="600" height="316">
+  <defs>
+    <style>
+      .bond {
+        stroke: #1d1d1b;
+        stroke-width: 5.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+      .atom {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 68px;
+        fill: #1d1d1b;
+        font-weight: 400;
+      }
+      .sub {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 46px;
+        fill: #1d1d1b;
+        font-weight: 400;
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="0" y="0" width="600" height="316" fill="#ffffff" />
+
+  
+  <g id="anel-piridina">
+    
+    <polyline class="bond" points="189.3,199 189.3,77 295,16 400.7,77 400.7,199" />
+
+    
+    <line class="bond" x1="189.3" y1="199" x2="264" y2="242.1" />
+    <line class="bond" x1="400.7" y1="199" x2="326" y2="242.1" />
+
+    
+    <circle class="bond" cx="295" cy="138" r="76" />
+  </g>
+
+  
+  <line class="bond" x1="189.3" y1="199" x2="118" y2="240.2" />
+
+  
+  <line class="bond" x1="400.7" y1="199" x2="472" y2="240.2" />
+
+  
+  <text class="atom" x="295" y="272" text-anchor="middle">N</text>
+  <text class="atom" x="108" y="272" text-anchor="end">NC</text>
+  <text class="atom" x="480" y="272">NH<tspan class="sub" dy="14">2</tspan></text>
+</svg>

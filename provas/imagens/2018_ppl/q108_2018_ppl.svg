@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -35 1020 985" width="1020" height="985">
+  <defs>
+    <style>
+      .bond {
+        stroke: #222220;
+        stroke-width: 11;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+      .bond-thin {
+        stroke: #222220;
+        stroke-width: 9.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+      .atom {
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-size: 148px;
+        fill: #222220;
+        font-weight: 400;
+        letter-spacing: -2px;
+      }
+      .label {
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-size: 76px;
+        fill: #222220;
+        font-weight: 700;
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="0" y="-35" width="1020" height="985" fill="#ffffff" />
+
+  
+  <g id="anel-benzenico">
+    <polygon class="bond" points="325,369 494.7,467 494.7,663 325,761 155.3,663 155.3,467" />
+
+    
+    <line class="bond-thin" x1="325" y1="398" x2="469" y2="481" />
+    <line class="bond-thin" x1="469" y1="648" x2="325" y2="731" />
+    <line class="bond-thin" x1="181" y1="648" x2="181" y2="482" />
+  </g>
+
+  
+  <g id="grupo-carboxilo">
+    <line class="bond" x1="325" y1="369" x2="325" y2="173" />
+
+    
+    <line class="bond-thin" x1="331.5" y1="161.7" x2="175.6" y2="71.7" />
+    <line class="bond-thin" x1="318.5" y1="184.3" x2="162.6" y2="94.3" />
+
+    
+    <line class="bond" x1="325" y1="173" x2="478" y2="85" />
+
+    
+    <text class="atom" x="96" y="94" text-anchor="middle">O</text>
+    <text class="atom" x="488" y="134">OH</text>
+  </g>
+
+  
+  <g id="grupo-ester">
+    
+    <line class="bond" x1="494.7" y1="467" x2="635" y2="386" />
+
+    
+    <line class="bond" x1="756" y1="386" x2="896" y2="467" />
+
+    
+    <line class="bond" x1="896" y1="467" x2="1002" y2="406" />
+
+    
+    <line class="bond-thin" x1="883" y1="467" x2="883" y2="652" />
+    <line class="bond-thin" x1="909" y1="467" x2="909" y2="652" />
+
+    <text class="atom" x="634" y="422">O</text>
+    <text class="atom" x="896" y="790" text-anchor="middle">O</text>
+  </g>
+
+  
+  <text class="label" x="510" y="908" text-anchor="middle">Ácido acetilsalicílico</text>
+</svg>
