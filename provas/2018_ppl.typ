@@ -144,7 +144,7 @@
     $
   ]
 
-  #h(1em) Por causa da toxicidade do bário (Ba2+), é desejado que o contraste não seja absorvido, sendo totalmente eliminado nas fezes. A eventual absorção de íons Ba2+, porém, pode levar a reações adversas ainda nas primeiras horas após sua administração, como vômito, cólicas, diarreia, tremores, crises convulsivas e até mesmo a morte.
+  #h(1em) Por causa da toxicidade do bário (Ba#super[2+]), é desejado que o contraste não seja absorvido, sendo totalmente eliminado nas fezes. A eventual absorção de íons Ba#super[2+], porém, pode levar a reações adversas ainda nas primeiras horas após sua administração, como vômito, cólicas, diarreia, tremores, crises convulsivas e até mesmo a morte.
 
   #align(right)[
     #text(size: 8pt)[

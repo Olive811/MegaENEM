@@ -63,3 +63,37 @@
 // 2018
 #include "provas/2018.typ"
 #include "provas/2018_ppl.typ"
+
+// 2019
+#include "provas/2019.typ"
+#include "provas/2019_ppl.typ"
+
+// 2020
+#include "provas/2020.typ"
+#include "provas/2020_dig.typ"
+#include "provas/2020_ppl.typ"
+
+// 2021
+#include "provas/2021.typ"
+#include "provas/2021_ppl.typ"
+
+// 2022
+#include "provas/2022.typ"
+#include "provas/2022_ppl.typ"
+
+// 2023
+#include "provas/2023.typ"
+#include "provas/2023_ppl.typ"
+
+// 2024
+#include "provas/2024.typ"
+#include "provas/2024_ppl.typ"
+
+// 2025
+#include "provas/2025.typ"
+#include "provas/2025_ppl.typ"
+#include "provas/2025_belem.typ"
+
+// 2026
+#include "provas/2026.typ"
+#include "provas/2026_ppl.typ"
