@@ -58,7 +58,7 @@
       else if calc.odd(y) { white }
       else { rgb("#fafafa") },
     table.header[*Questao*][*Resposta*][*Conteúdo*][*Dificuldade*],
-    [91], [], [Eletroquímica], [Médio],
+    [91], [A], [Eletroquímica], [Médio],
     [95], [], [Termoquímica], [Muito Difícil],
     [103], [], [Eletroquímica], [Médio],
     [104], [], [Química Ambiental: Alterações Ambientais II], [Muito Fácil],
