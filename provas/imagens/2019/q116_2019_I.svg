@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390">
+  <rect x="0" y="0" width="760" height="390" fill="#ffffff" />
+
+  
+  <text x="380" y="48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" fill="#222222">
+    Representação simplificada da estrutura
+  </text>
+  <text x="380" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" fill="#222222">
+    de um fosfolipídio
+  </text>
+
+  
+  <path d="M 340,174 L 315,176 L 315,367 L 340,368" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <text x="292" y="256" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#222222">
+    Caudas
+  </text>
+  <text x="292" y="290" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#222222">
+    hidrocarbônicas
+  </text>
+
+  
+  <line x1="383" y1="168" x2="383" y2="366" stroke="#222222" stroke-width="8" stroke-linecap="round" />
+  <polyline points="403,168 403,300 456,358" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <circle cx="394" cy="150" r="25" fill="#222222" />
+
+  
+  <g fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="491" y1="146" x2="438" y2="146" />
+    <polyline points="456,128 438,146 456,164" />
+  </g>
+  <text x="502" y="137" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#222222">
+    Cabeça
+  </text>
+  <text x="502" y="171" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#222222">
+    polar
+  </text>
+
+  
+  <g fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="498" y1="302" x2="432" y2="302" />
+    <polyline points="450,284 432,302 450,320" />
+  </g>
+  <text x="504" y="313" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#222222">
+    Insaturação
+  </text>
+</svg>

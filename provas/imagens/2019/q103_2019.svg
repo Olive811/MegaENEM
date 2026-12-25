@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+  <defs>
+    
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#222222" />
+    </marker>
+
+    
+    <path id="biochip-shape" d="M 175.98,-15 L 274.02,-15
+             A 30,30 0 0 1 325.98,-15
+             L 424.02,-15
+             A 30,30 0 1 1 424.02,15
+             L 325.98,15
+             A 30,30 0 0 1 274.02,15
+             L 175.98,15
+             A 30,30 0 1 1 175.98,-15 Z" fill="none" stroke="#222222" stroke-width="3.5" stroke-linejoin="round" />
+  </defs>
+
+  
+  <rect x="2" y="2" width="596" height="496" fill="#ffffff" stroke="#222222" stroke-width="3" />
+  
+  <line x1="2" y1="250" x2="598" y2="250" stroke="#222222" stroke-width="2.5" />
+
+  
+  <text x="42" y="42" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" fill="#222222">
+    (i) Biochip antes da adição de soro
+  </text>
+
+  
+  <use href="#biochip-shape" transform="translate(0, 155)" />
+
+  
+  <text x="300" y="82" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#222222">
+    Enzimas
+  </text>
+  <line x1="300" y1="92" x2="300" y2="117" stroke="#222222" stroke-width="2" marker-end="url(#arrow)" />
+
+  
+  <text x="450" y="82" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#222222">
+    KI
+  </text>
+  <line x1="450" y1="92" x2="450" y2="117" stroke="#222222" stroke-width="2" marker-end="url(#arrow)" />
+
+  
+  <text x="42" y="292" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" fill="#222222">
+    (ii) Biochip após a adição de soro
+  </text>
+
+  
+  <circle cx="450" cy="405" r="28.5" fill="#bcbcbc" />
+
+  
+  <use href="#biochip-shape" transform="translate(0, 405)" />
+
+  
+  <text x="150" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#222222">
+    Soro
+  </text>
+  <line x1="150" y1="342" x2="150" y2="367" stroke="#222222" stroke-width="2" marker-end="url(#arrow)" />
+
+  
+  <text x="450" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#222222">
+    Cor
+  </text>
+  <line x1="450" y1="342" x2="450" y2="367" stroke="#222222" stroke-width="2" marker-end="url(#arrow)" />
+
+  
+  <line x1="142" y1="450" x2="215" y2="450" stroke="#222222" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="178" y="476" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#222222">
+    Fluxo
+  </text>
+</svg>

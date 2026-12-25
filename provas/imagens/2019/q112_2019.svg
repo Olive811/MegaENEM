@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 222" width="880" height="222">
+  <style>
+    .text {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 18px;
+      fill: #222222;
+      text-anchor: middle;
+    }
+    .header {
+      font-weight: bold;
+    }
+    .sub {
+      font-size: 13px;
+      baseline-shift: sub;
+    }
+    .grid {
+      stroke: #444444;
+      stroke-width: 1.2;
+      fill: none;
+    }
+  </style>
+
+  
+  <rect x="2" y="2" width="876" height="218" fill="#ffffff" />
+
+  
+  <rect x="2" y="2" width="876" height="58" fill="#d3d3d3" />
+
+  
+  <line class="grid" x1="2" y1="2" x2="878" y2="2" />
+  <line class="grid" x1="2" y1="60" x2="878" y2="60" />
+  <line class="grid" x1="2" y1="100" x2="878" y2="100" />
+  <line class="grid" x1="2" y1="140" x2="878" y2="140" />
+  <line class="grid" x1="2" y1="180" x2="878" y2="180" />
+  <line class="grid" x1="2" y1="220" x2="878" y2="220" />
+
+  
+  <line class="grid" x1="2" y1="2" x2="2" y2="220" />
+  <line class="grid" x1="78" y1="2" x2="78" y2="220" />
+  <line class="grid" x1="232" y1="2" x2="232" y2="220" />
+  <line class="grid" x1="522" y1="2" x2="522" y2="220" />
+  <line class="grid" x1="878" y1="2" x2="878" y2="220" />
+
+  
+  <text class="text header" x="40" y="37">Fração</text>
+
+  <text class="text header" x="155" y="26">Faixa de</text>
+  <text class="text header" x="155" y="48">temperatura (°C)</text>
+
+  <text class="text header" x="377" y="37">Exemplos de produto(s)</text>
+
+  <text class="text header" x="700" y="26">Número de átomos de carbono</text>
+  <text class="text header" x="700" y="48">
+    (hidrocarboneto de fórmula geral C<tspan class="sub">n</tspan>H<tspan class="sub">2n+2</tspan>)
+  </text>
+
+  
+  <text class="text" x="40" y="86">1</text>
+  <text class="text" x="155" y="86">Até 20</text>
+  <text class="text" x="377" y="86">Gás natural e gás de cozinha (GLP)</text>
+  <text class="text" x="700" y="86">C<tspan class="sub">1</tspan> a C<tspan class="sub">4</tspan></text>
+
+  
+  <text class="text" x="40" y="126">2</text>
+  <text class="text" x="155" y="126">30 a 180</text>
+  <text class="text" x="377" y="126">Gasolina</text>
+  <text class="text" x="700" y="126">C<tspan class="sub">6</tspan> a C<tspan class="sub">12</tspan></text>
+
+  
+  <text class="text" x="40" y="166">3</text>
+  <text class="text" x="155" y="166">170 a 290</text>
+  <text class="text" x="377" y="166">Querosene</text>
+  <text class="text" x="700" y="166">C<tspan class="sub">11</tspan> a C<tspan class="sub">16</tspan></text>
+
+  
+  <text class="text" x="40" y="206">4</text>
+  <text class="text" x="155" y="206">260 a 350</text>
+  <text class="text" x="377" y="206">Óleo diesel</text>
+  <text class="text" x="700" y="206">C<tspan class="sub">14</tspan> a C<tspan class="sub">18</tspan></text>
+</svg>
