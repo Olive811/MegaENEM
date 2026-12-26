@@ -3,7 +3,7 @@
   disciplina: "Química",
   nivel: "Médio",
   numero: 00,
-  prova: "ENEM",
+  prova: "ENEM PPL",
   ano: 2019,
   caderno: "Azul",
   dia: 2,
@@ -47,6 +47,14 @@
     path("imagens/2015_ppl/q68_2015_ppl.jxl"),
     width: 80%
   )
+]
+
+// Fórmula
+
+#text(size: 16pt)[
+  $
+    
+  $
 ]
 
 ///////////////////////

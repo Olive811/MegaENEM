@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" width="800" height="310">
+  <style>
+    .border {
+      stroke: #231f20;
+      stroke-width: 2;
+      fill: none;
+    }
+    .header-bg {
+      fill: #d1d3d4;
+      stroke: #231f20;
+      stroke-width: 2;
+    }
+    .header-text {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 32px;
+      font-weight: bold;
+      fill: #231f20;
+      text-anchor: middle;
+    }
+    .cell-text {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 32px;
+      fill: #231f20;
+      text-anchor: middle;
+    }
+    .frac-text {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 23px;
+      font-weight: bold;
+      fill: #231f20;
+      text-anchor: middle;
+    }
+    .paren {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 54px;
+      font-weight: normal;
+      fill: #231f20;
+      text-anchor: middle;
+    }
+    .frac-line {
+      stroke: #231f20;
+      stroke-width: 2.5;
+    }
+  </style>
+
+  
+  <rect width="800" height="310" fill="#ffffff" />
+
+  
+  <rect class="header-bg" x="2" y="2" width="796" height="110" />
+  <text class="header-text" x="172" y="68">Ligação química</text>
+  <text class="header-text" x="515" y="68">Energia de ligação</text>
+
+  
+  <g transform="translate(715, 58)">
+    <text class="paren" x="-38" y="18">(</text>
+    <text class="frac-text" x="0" y="-8">kJ</text>
+    <line class="frac-line" x1="-26" y1="0" x2="26" y2="0" />
+    <text class="frac-text" x="0" y="26">mol</text>
+    <text class="paren" x="38" y="18">)</text>
+  </g>
+
+  
+  <rect class="border" x="2" y="2" width="796" height="306" />
+
+  
+  <line class="border" x1="343" y1="2" x2="343" y2="308" />
+
+  
+  <line class="border" x1="2" y1="177" x2="798" y2="177" />
+  <line class="border" x1="2" y1="242" x2="798" y2="242" />
+
+  
+  <text class="cell-text" x="172" y="156">H–H</text>
+  <text class="cell-text" x="571" y="156">437</text>
+
+  
+  <text class="cell-text" x="172" y="221">H–O</text>
+  <text class="cell-text" x="571" y="221">463</text>
+
+  
+  <text class="cell-text" x="172" y="286">O=O</text>
+  <text class="cell-text" x="571" y="286">494</text>
+</svg>

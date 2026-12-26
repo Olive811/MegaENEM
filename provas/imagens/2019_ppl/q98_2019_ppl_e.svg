@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 410" width="600" height="410">
+  <style>
+    .bond {
+      stroke: #221e1f;
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+    .label {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 56px;
+      fill: #221e1f;
+    }
+    .sub {
+      font-size: 34px;
+    }
+  </style>
+  <rect width="600" height="410" fill="#ffffff" />
+
+  
+  <polygon class="bond" points="135,96 221,146 221,246 135,296 49,246 49,146" />
+
+  
+  <line class="bond" x1="65" y1="155" x2="65" y2="237" />
+  <line class="bond" x1="135" y1="114" x2="205" y2="155" />
+  <line class="bond" x1="135" y1="278" x2="205" y2="237" />
+
+  
+  <line class="bond" x1="135" y1="96" x2="135" y2="56" />
+  <text class="label" x="75" y="48">HO</text>
+
+  
+  <line class="bond" x1="135" y1="296" x2="135" y2="338" />
+  <text class="label" x="22" y="388">H<tspan class="sub" dy="14">3</tspan><tspan dy="-14">CO</tspan></text>
+
+  
+  <line class="bond" x1="221" y1="146" x2="285" y2="146" />
+  <text class="label" x="290" y="166">C(CH<tspan class="sub" dy="14">3</tspan><tspan dy="-14">)</tspan><tspan class="sub" dy="14">3</tspan></text>
+</svg>

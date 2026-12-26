@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 530" width="600" height="530">
+  <style>
+    .border {
+      stroke: #231f20;
+      stroke-width: 2;
+      fill: none;
+    }
+    .header-bg {
+      fill: #d1d3d4;
+      stroke: #231f20;
+      stroke-width: 2;
+    }
+    .header-text {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 36px;
+      font-weight: bold;
+      fill: #231f20;
+      text-anchor: middle;
+    }
+    .row-text {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 33px;
+      fill: #231f20;
+    }
+    .sub {
+      font-size: 22px;
+    }
+    .frac-text {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 25px;
+      fill: #231f20;
+      text-anchor: middle;
+    }
+    .frac-line {
+      stroke: #231f20;
+      stroke-width: 2;
+    }
+  </style>
+
+  
+  <rect width="600" height="530" fill="#ffffff" />
+
+  
+  <rect class="header-bg" x="2" y="2" width="596" height="68" />
+  <text class="header-text" x="300" y="49">Tipos de resíduos</text>
+
+  
+  <rect class="border" x="2" y="2" width="596" height="526" />
+
+  
+  <line class="border" x1="2" y1="146" x2="598" y2="146" />
+  <line class="border" x1="2" y1="222" x2="598" y2="222" />
+  <line class="border" x1="2" y1="298" x2="598" y2="298" />
+  <line class="border" x1="2" y1="374" x2="598" y2="374" />
+  <line class="border" x1="2" y1="450" x2="598" y2="450" />
+
+  
+  <text class="row-text" x="22" y="119">I - Solução de H<tspan class="sub" dy="8">2</tspan><tspan dy="-8">CrO</tspan><tspan class="sub" dy="8">4</tspan><tspan dy="-8"> 0,1</tspan></text>
+  <g transform="translate(442, 108)">
+    <text class="frac-text" x="0" y="-8">mol</text>
+    <line class="frac-line" x1="-24" y1="0" x2="24" y2="0" />
+    <text class="frac-text" x="0" y="25">L</text>
+  </g>
+
+  
+  <text class="row-text" x="22" y="195">II - Solução de NaOH 0,2</text>
+  <g transform="translate(432, 184)">
+    <text class="frac-text" x="0" y="-8">mol</text>
+    <line class="frac-line" x1="-24" y1="0" x2="24" y2="0" />
+    <text class="frac-text" x="0" y="25">L</text>
+  </g>
+
+  
+  <text class="row-text" x="22" y="271">III - Solução de HCl 0,1</text>
+  <g transform="translate(402, 260)">
+    <text class="frac-text" x="0" y="-8">mol</text>
+    <line class="frac-line" x1="-24" y1="0" x2="24" y2="0" />
+    <text class="frac-text" x="0" y="25">L</text>
+  </g>
+
+  
+  <text class="row-text" x="22" y="347">IV - Solução de H<tspan class="sub" dy="8">2</tspan><tspan dy="-8">SO</tspan><tspan class="sub" dy="8">4</tspan><tspan dy="-8"> 0,1</tspan></text>
+  <g transform="translate(454, 336)">
+    <text class="frac-text" x="0" y="-8">mol</text>
+    <line class="frac-line" x1="-24" y1="0" x2="24" y2="0" />
+    <text class="frac-text" x="0" y="25">L</text>
+  </g>
+
+  
+  <text class="row-text" x="22" y="423">V - Solução de CH<tspan class="sub" dy="8">3</tspan><tspan dy="-8">COOH 0,2</tspan></text>
+  <g transform="translate(510, 412)">
+    <text class="frac-text" x="0" y="-8">mol</text>
+    <line class="frac-line" x1="-24" y1="0" x2="24" y2="0" />
+    <text class="frac-text" x="0" y="25">L</text>
+  </g>
+
+  
+  <text class="row-text" x="22" y="499">VI - Solução de NaHCO<tspan class="sub" dy="8">3</tspan><tspan dy="-8"> 0,1</tspan></text>
+  <g transform="translate(476, 488)">
+    <text class="frac-text" x="0" y="-8">mol</text>
+    <line class="frac-line" x1="-24" y1="0" x2="24" y2="0" />
+    <text class="frac-text" x="0" y="25">L</text>
+  </g>
+</svg>
