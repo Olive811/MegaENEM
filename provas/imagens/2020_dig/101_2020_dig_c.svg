@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180">
+  <g stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    
+    <polyline points="20,120 85,155 150,120" />
+    
+    <line x1="85" y1="143" x2="140" y2="113" />
+    
+    <line x1="150" y1="120" x2="150" y2="62" />
+  </g>
+  
+  
+  <text x="135" y="48" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="normal" text-anchor="start" fill="#000000">OH</text>
+</svg>

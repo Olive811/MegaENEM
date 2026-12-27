@@ -64,7 +64,7 @@
 #include "provas/2018.typ"
 #include "provas/2018_ppl.typ"
 
-// 2019 (em progresso...)
+// 2019 (concluído)
 #include "provas/2019.typ"
 #include "provas/2019_ppl.typ"
 
