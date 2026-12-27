@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 252" width="1000" height="252">
+  <style>
+    .border {
+      stroke: #444;
+      stroke-width: 1.5;
+      fill: none;
+    }
+    .header-bg {
+      fill: #c8cacb;
+    }
+    .header-text {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 18px;
+      font-weight: bold;
+      fill: #222;
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
+    .cell-text {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 18px;
+      fill: #222;
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
+  </style>
+
+  
+  <rect x="0" y="0" width="1000" height="252" fill="#ffffff" />
+
+  
+  <rect x="1" y="1" width="998" height="33" class="header-bg" />
+
+  
+  <rect x="1" y="1" width="998" height="250" class="border" />
+
+  
+  <line x1="153" y1="1" x2="153" y2="251" class="border" />
+  <line x1="415" y1="1" x2="415" y2="251" class="border" />
+
+  
+  <line x1="1" y1="34" x2="999" y2="34" class="border" />
+  <line x1="153" y1="65" x2="999" y2="65" class="border" />
+  <line x1="153" y1="96" x2="999" y2="96" class="border" />
+  <line x1="153" y1="127" x2="999" y2="127" class="border" />
+  <line x1="1" y1="158" x2="999" y2="158" class="border" />
+  <line x1="153" y1="189" x2="999" y2="189" class="border" />
+  <line x1="153" y1="220" x2="999" y2="220" class="border" />
+
+  
+  <text x="77" y="17.5" class="header-text">Etapa</text>
+  <text x="284" y="17.5" class="header-text">Subetapa</text>
+  <text x="707" y="17.5" class="header-text">O que ocorre</text>
+
+  
+  <text x="77" y="84" class="cell-text">Preparação da</text>
+  <text x="77" y="108" class="cell-text">matéria-prima</text>
+
+  <text x="284" y="49.5" class="cell-text">Seleção dos grãos</text>
+  <text x="707" y="49.5" class="cell-text">Separação das sujidades mais grossas</text>
+
+  <text x="284" y="80.5" class="cell-text">Descascamento</text>
+  <text x="707" y="80.5" class="cell-text">Separação de polpa e casca</text>
+
+  <text x="284" y="111.5" class="cell-text">Trituração</text>
+  <text x="707" y="111.5" class="cell-text">Rompimento dos tecidos e das paredes das células</text>
+
+  <text x="284" y="142.5" class="cell-text">Cozimento</text>
+  <text x="707" y="142.5" class="cell-text">Aumento da permeabilidade das membranas celulares</text>
+
+  
+  <text x="77" y="192.5" class="cell-text">Extração do</text>
+  <text x="77" y="216.5" class="cell-text">óleo bruto</text>
+
+  <text x="284" y="173.5" class="cell-text">Prensagem</text>
+  <text x="707" y="173.5" class="cell-text">Remoção parcial do óleo</text>
+
+  <text x="284" y="204.5" class="cell-text">Extração</text>
+  <text x="707" y="204.5" class="cell-text">Obtenção do óleo bruto com hexano</text>
+
+  <text x="284" y="235.5" class="cell-text">Destilação</text>
+  <text x="707" y="235.5" class="cell-text">Separação do óleo e do solvente</text>
+</svg>

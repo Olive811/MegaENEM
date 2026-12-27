@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540">
+  <style>
+    .axis {
+      stroke: #222;
+      stroke-width: 1.8;
+      fill: none;
+    }
+    .tick {
+      stroke: #222;
+      stroke-width: 1.5;
+    }
+    .dashed {
+      stroke: #444;
+      stroke-width: 1.5;
+      stroke-dasharray: 6,4;
+    }
+    .cylinder-outline {
+      stroke: #222;
+      stroke-width: 1.8;
+      fill: none;
+    }
+    .water-body {
+      fill: #b0b3b5;
+    }
+    .water-surface {
+      fill: #cbcdce;
+      stroke: #ffffff;
+      stroke-width: 1.8;
+    }
+    .axis-label {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 24px;
+      font-weight: bold;
+      fill: #222;
+      text-anchor: middle;
+    }
+    .tick-label {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 22px;
+      fill: #222;
+      text-anchor: end;
+      dominant-baseline: central;
+    }
+    .proveta-label {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 22px;
+      font-weight: bold;
+      fill: #222;
+      text-anchor: middle;
+    }
+    .obj-a {
+      fill: #d0d2d3;
+      stroke: #222;
+      stroke-width: 2;
+    }
+    .obj-b {
+      fill: #909294;
+      stroke: #222;
+      stroke-width: 2;
+    }
+    .obj-c {
+      fill: #646668;
+      stroke: #222;
+      stroke-width: 2;
+    }
+    .obj-d {
+      fill: #47494b;
+      stroke: #222;
+      stroke-width: 2;
+    }
+    .obj-text-dark {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 24px;
+      fill: #222;
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
+    .obj-text-light {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 24px;
+      fill: #fff;
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
+  </style>
+
+  
+  <line class="axis" x1="112" y1="496" x2="112" y2="20" />
+  <polygon points="112,8 103,24 121,24" fill="#222" />
+  <line class="axis" x1="112" y1="496" x2="788" y2="496" />
+
+  
+  <text x="26" y="255" class="axis-label" transform="rotate(-90 26 255)">Volume de água (mL)</text>
+
+  
+  
+  <g class="tick">
+    <line x1="112" y1="82" x2="128" y2="82" />
+    <line x1="112" y1="109.6" x2="128" y2="109.6" />
+    <line x1="112" y1="137.2" x2="128" y2="137.2" />
+    <line x1="112" y1="164.8" x2="128" y2="164.8" />
+    <line x1="112" y1="192.4" x2="128" y2="192.4" />
+    <line x1="112" y1="220" x2="128" y2="220" />
+    <line x1="112" y1="247.6" x2="128" y2="247.6" />
+    <line x1="112" y1="275.2" x2="128" y2="275.2" />
+    <line x1="112" y1="302.8" x2="128" y2="302.8" />
+    <line x1="112" y1="330.4" x2="128" y2="330.4" />
+    <line x1="112" y1="358" x2="128" y2="358" />
+    <line x1="112" y1="385.6" x2="128" y2="385.6" />
+    <line x1="112" y1="413.2" x2="128" y2="413.2" />
+    <line x1="112" y1="440.8" x2="128" y2="440.8" />
+    <line x1="112" y1="468.4" x2="128" y2="468.4" />
+  </g>
+
+  
+  <text x="102" y="82" class="tick-label">16</text>
+  <text x="102" y="137.2" class="tick-label">14</text>
+  <text x="102" y="192.4" class="tick-label">12</text>
+  <text x="102" y="247.6" class="tick-label">10</text>
+  <text x="102" y="302.8" class="tick-label">8</text>
+  <text x="102" y="358" class="tick-label">6</text>
+  <text x="102" y="413.2" class="tick-label">4</text>
+  <text x="102" y="468.4" class="tick-label">2</text>
+
+  
+  <line class="dashed" x1="128" y1="385.6" x2="180" y2="385.6" /> 
+  <line class="dashed" x1="128" y1="330.4" x2="304" y2="330.4" /> 
+  <line class="dashed" x1="128" y1="247.6" x2="428" y2="247.6" /> 
+  <line class="dashed" x1="128" y1="192.4" x2="552" y2="192.4" /> 
+  <line class="dashed" x1="128" y1="82" x2="676" y2="82" />       
+
+  
+  <g transform="translate(180, 0)">
+    <rect class="water-body" x="0" y="385.6" width="52" height="110.4" />
+    <ellipse class="water-surface" cx="26" cy="385.6" rx="26" ry="15" />
+    <line class="cylinder-outline" x1="0" y1="37" x2="0" y2="496" />
+    <line class="cylinder-outline" x1="52" y1="37" x2="52" y2="496" />
+    <ellipse class="cylinder-outline" cx="26" cy="37" rx="26" ry="15" />
+    <text x="26" y="528" class="proveta-label">Proveta</text>
+  </g>
+
+  
+  <g transform="translate(304, 0)">
+    <rect class="water-body" x="0" y="330.4" width="52" height="165.6" />
+    <ellipse class="water-surface" cx="26" cy="330.4" rx="26" ry="15" />
+    
+    <ellipse class="obj-a" cx="26" cy="466" rx="25" ry="29" />
+    <text x="26" y="466" class="obj-text-dark">A</text>
+    <line class="cylinder-outline" x1="0" y1="37" x2="0" y2="496" />
+    <line class="cylinder-outline" x1="52" y1="37" x2="52" y2="496" />
+    <ellipse class="cylinder-outline" cx="26" cy="37" rx="26" ry="15" />
+    <text x="26" y="528" class="proveta-label">Proveta</text>
+  </g>
+
+  
+  <g transform="translate(428, 0)">
+    <rect class="water-body" x="0" y="247.6" width="52" height="248.4" />
+    <ellipse class="water-surface" cx="26" cy="247.6" rx="26" ry="15" />
+    
+    <ellipse class="obj-a" cx="26" cy="466" rx="25" ry="29" />
+    <text x="26" y="466" class="obj-text-dark">A</text>
+    
+    <rect class="obj-b" x="1" y="392" width="50" height="42" />
+    <text x="26" y="413" class="obj-text-dark">B</text>
+    <line class="cylinder-outline" x1="0" y1="37" x2="0" y2="496" />
+    <line class="cylinder-outline" x1="52" y1="37" x2="52" y2="496" />
+    <ellipse class="cylinder-outline" cx="26" cy="37" rx="26" ry="15" />
+    <text x="26" y="528" class="proveta-label">Proveta</text>
+  </g>
+
+  
+  <g transform="translate(552, 0)">
+    <rect class="water-body" x="0" y="192.4" width="52" height="303.6" />
+    <ellipse class="water-surface" cx="26" cy="192.4" rx="26" ry="15" />
+    
+    <ellipse class="obj-a" cx="26" cy="466" rx="25" ry="29" />
+    <text x="26" y="466" class="obj-text-dark">A</text>
+    
+    <rect class="obj-b" x="1" y="392" width="50" height="42" />
+    <text x="26" y="413" class="obj-text-dark">B</text>
+    
+    <circle class="obj-c" cx="26" cy="364" r="24" />
+    <text x="26" y="364" class="obj-text-light">C</text>
+    <line class="cylinder-outline" x1="0" y1="37" x2="0" y2="496" />
+    <line class="cylinder-outline" x1="52" y1="37" x2="52" y2="496" />
+    <ellipse class="cylinder-outline" cx="26" cy="37" rx="26" ry="15" />
+    <text x="26" y="528" class="proveta-label">Proveta</text>
+  </g>
+
+  
+  <g transform="translate(676, 0)">
+    <rect class="water-body" x="0" y="82" width="52" height="414" />
+    <ellipse class="water-surface" cx="26" cy="82" rx="26" ry="15" />
+    
+    <ellipse class="obj-a" cx="26" cy="466" rx="25" ry="29" />
+    <text x="26" y="466" class="obj-text-dark">A</text>
+    
+    <rect class="obj-b" x="1" y="392" width="50" height="42" />
+    <text x="26" y="413" class="obj-text-dark">B</text>
+    
+    <circle class="obj-c" cx="26" cy="364" r="24" />
+    <text x="26" y="364" class="obj-text-light">C</text>
+    
+    <polygon class="obj-d" points="26,276 50,291 50,321 26,336 2,321 2,291" />
+    <text x="26" y="306" class="obj-text-light">D</text>
+    <line class="cylinder-outline" x1="0" y1="37" x2="0" y2="496" />
+    <line class="cylinder-outline" x1="52" y1="37" x2="52" y2="496" />
+    <ellipse class="cylinder-outline" cx="26" cy="37" rx="26" ry="15" />
+    <text x="26" y="528" class="proveta-label">Proveta</text>
+  </g>
+</svg>

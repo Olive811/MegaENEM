@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440">
+  <style>
+    .bond {
+      stroke: #222;
+      stroke-width: 6;
+      stroke-linecap: butt;
+    }
+    .bracket {
+      stroke: #222;
+      stroke-width: 7;
+      stroke-linecap: square;
+      fill: none;
+    }
+    .atom {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 74px;
+      fill: #222;
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
+    .sub {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 72px;
+      fill: #222;
+    }
+    .title {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 46px;
+      font-weight: bold;
+      fill: #222;
+      text-anchor: middle;
+    }
+  </style>
+
+  
+  <polyline class="bracket" points="238,16 215,16 215,332 238,332" />
+  <polyline class="bracket" points="455,16 478,16 478,332 455,332" />
+
+  
+  <line class="bond" x1="145" y1="174" x2="238" y2="174" />
+  <line class="bond" x1="308" y1="174" x2="372" y2="174" />
+  <line class="bond" x1="442" y1="174" x2="533" y2="174" />
+
+  
+  <line class="bond" x1="274" y1="98" x2="274" y2="138" />
+  <line class="bond" x1="274" y1="210" x2="274" y2="255" />
+
+  
+  <line class="bond" x1="404" y1="98" x2="404" y2="138" />
+  <line class="bond" x1="404" y1="210" x2="404" y2="255" />
+
+  
+  <text x="274" y="60" class="atom">H</text>
+  <text x="274" y="174" class="atom">C</text>
+  <text x="274" y="294" class="atom">H</text>
+
+  
+  <text x="415" y="60" class="atom">Cl</text>
+  <text x="404" y="174" class="atom">C</text>
+  <text x="404" y="294" class="atom">H</text>
+
+  
+  <text x="502" y="346" class="sub">n</text>
+
+  
+  <text x="340" y="416" class="title">Policloreto de vinila (PVC)</text>
+</svg>
