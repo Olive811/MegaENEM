@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="100%" height="auto">
+  <style>
+    .bond { stroke: #000000; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .wedge { fill: #000000; stroke: #000000; stroke-width: 1; stroke-linejoin: round; }
+    .atom { font-family: Arial, Helvetica, sans-serif; font-size: 20px; fill: #000000; text-anchor: middle; dominant-baseline: central; }
+    .sub { font-size: 14px; }
+    .label { font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: bold; fill: #000000; text-anchor: middle; }
+  </style>
+
+  
+  <rect width="1100" height="320" fill="#ffffff" />
+
+  
+  <g id="molecula-I" transform="translate(20, 0)">
+    
+    <polygon class="bond" points="80,75 110,92 110,127 80,144 50,127 50,92" />
+    
+    <line class="bond" x1="80" y1="82" x2="104" y2="96" />
+    <line class="bond" x1="104" y1="123" x2="80" y2="137" />
+    <line class="bond" x1="56" y1="123" x2="56" y2="96" />
+
+    
+    <line class="bond" x1="110" y1="92" x2="140" y2="75" />
+    
+    <line class="bond" x1="137" y1="77" x2="137" y2="47" />
+    <line class="bond" x1="143" y1="77" x2="143" y2="47" />
+    <text class="atom" x="140" y="34">O</text>
+    
+    <line class="bond" x1="140" y1="75" x2="162" y2="88" />
+    <text class="atom" x="172" y="94">H</text>
+
+    
+    <line class="bond" x1="50" y1="127" x2="28" y2="140" />
+    <text class="atom" x="11" y="148">HO</text>
+
+    
+    <line class="bond" x1="80" y1="144" x2="80" y2="170" />
+    <text class="atom" x="96" y="185">OCH<tspan class="sub" dy="5">3</tspan></text>
+
+    
+    <text class="label" x="80" y="280">I</text>
+  </g>
+
+  
+  <g id="molecula-II" transform="translate(240, 0)">
+    
+    <line class="bond" x1="78" y1="70" x2="112" y2="90" />
+    <line class="bond" x1="112" y1="90" x2="112" y2="132" />
+    <line class="bond" x1="112" y1="132" x2="78" y2="152" />
+    <line class="bond" x1="78" y1="152" x2="44" y2="132" />
+    <line class="bond" x1="44" y1="132" x2="44" y2="104" />
+    <line class="bond" x1="56" y1="83" x2="78" y2="70" />
+
+    
+    <line class="bond" x1="106" y1="94" x2="106" y2="128" />
+
+    
+    <line class="bond" x1="112" y1="90" x2="140" y2="81" />
+    <line class="bond" x1="160" y1="89" x2="174" y2="111" />
+    <line class="bond" x1="174" y1="111" x2="158" y2="134" />
+    <line class="bond" x1="166" y1="111" x2="152" y2="130" />
+    <line class="bond" x1="140" y1="141" x2="112" y2="132" />
+
+    
+    <line class="bond" x1="75" y1="72" x2="75" y2="44" />
+    <line class="bond" x1="81" y1="72" x2="81" y2="44" />
+    <text class="atom" x="78" y="30">O</text>
+
+    
+    <line class="bond" x1="46" y1="135" x2="22" y2="149" />
+    <line class="bond" x1="42" y1="129" x2="18" y2="143" />
+    <text class="atom" x="7" y="154">O</text>
+
+    
+    <line class="bond" x1="158" y1="68" x2="176" y2="50" />
+    <text class="atom" x="196" y="42">CH<tspan class="sub" dy="5">3</tspan></text>
+
+    
+    <line class="bond" x1="78" y1="152" x2="78" y2="180" />
+    <text class="atom" x="92" y="196">CH<tspan class="sub" dy="5">3</tspan></text>
+
+    
+    <text class="atom" x="40" y="92">HN</text>
+    <text class="atom" x="150" y="78">N</text>
+    <text class="atom" x="150" y="144">N</text>
+    <text class="atom" x="78" y="156" style="display:none">N</text>
+
+    
+    <text class="label" x="110" y="280">II</text>
+  </g>
+
+  
+  <g id="molecula-III" transform="translate(495, 0)">
+    
+    
+    <line class="bond" x1="65" y1="75" x2="100" y2="75" />
+    <line class="bond" x1="124" y1="84" x2="150" y2="112" />
+    <line class="bond" x1="65" y1="75" x2="30" y2="112" />
+
+    
+    <polygon class="wedge" points="30,112 63,144 63,149 30,116" />
+    <polygon class="wedge" points="63,144 117,144 117,149 63,149" />
+    <polygon class="wedge" points="117,144 150,112 150,116 117,149" />
+
+    
+    <text class="atom" x="112" y="75">O</text>
+
+    
+    <line class="bond" x1="65" y1="75" x2="65" y2="48" />
+    <text class="atom" x="86" y="34">CH<tspan class="sub" dy="5">2</tspan><tspan dy="-5">OH</tspan></text>
+
+    
+    
+    <line class="bond" x1="30" y1="112" x2="30" y2="146" />
+    <text class="atom" x="30" y="160">OH</text>
+    
+    <line class="bond" x1="63" y1="146" x2="63" y2="118" />
+    <text class="atom" x="63" y="104">OH</text>
+    
+    <line class="bond" x1="117" y1="146" x2="117" y2="176" />
+    <text class="atom" x="117" y="190">OH</text>
+    
+    <line class="bond" x1="150" y1="112" x2="150" y2="146" />
+    <text class="atom" x="150" y="160">OH</text>
+
+    
+    <text class="label" x="90" y="280">III</text>
+  </g>
+
+  
+  <g id="molecula-IV" transform="translate(730, 0)">
+    
+    <text class="atom" x="85" y="110">P</text>
+
+    
+    <line class="bond" x1="82" y1="95" x2="82" y2="66" />
+    <line class="bond" x1="88" y1="95" x2="88" y2="66" />
+    <text class="atom" x="85" y="50">O</text>
+
+    
+    <line class="bond" x1="72" y1="116" x2="48" y2="128" />
+    <text class="atom" x="28" y="135">HO</text>
+
+    
+    <line class="bond" x1="92" y1="122" x2="104" y2="146" />
+    <text class="atom" x="112" y="160">OH</text>
+
+    
+    <line class="bond" x1="98" y1="112" x2="124" y2="118" />
+    <text class="atom" x="145" y="122">OH</text>
+
+    
+    <text class="label" x="85" y="280">IV</text>
+  </g>
+
+  
+  <g id="molecula-V" transform="translate(920, 0)">
+    
+    <text class="atom" x="82" y="22">CH<tspan class="sub" dy="5">3</tspan></text>
+    <line class="bond" x1="76" y1="36" x2="76" y2="58" />
+
+    
+    
+    <line class="bond" x1="76" y1="58" x2="110" y2="78" />
+    <line class="bond" x1="76" y1="65" x2="104" y2="82" />
+    
+    <line class="bond" x1="110" y1="78" x2="110" y2="118" />
+    
+    <line class="bond" x1="110" y1="118" x2="136" y2="133" />
+    <text class="atom" x="155" y="142">OH</text>
+
+    
+    <line class="bond" x1="76" y1="58" x2="42" y2="78" />
+    <line class="bond" x1="42" y1="78" x2="42" y2="118" />
+    <line class="bond" x1="42" y1="118" x2="76" y2="138" />
+    
+    <line class="bond" x1="76" y1="138" x2="76" y2="178" />
+    <line class="bond" x1="70" y1="142" x2="70" y2="174" />
+
+    
+    <line class="bond" x1="76" y1="178" x2="50" y2="193" />
+    <text class="atom" x="28" y="200">H<tspan class="sub" dy="5">3</tspan><tspan dy="-5">C</tspan></text>
+
+    <line class="bond" x1="76" y1="178" x2="102" y2="193" />
+    <text class="atom" x="122" y="200">CH<tspan class="sub" dy="5">3</tspan></text>
+
+    
+    <text class="label" x="76" y="280">V</text>
+  </g>
+</svg>

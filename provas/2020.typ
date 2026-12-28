@@ -515,7 +515,7 @@
 
 #align(center)[
   #text(size: 1.5em)[
-    == Gabarito
+    == Gabarito: ENEM 2020 #text(fill: blue)[(Caderno Azul)]
   ]
   #v(1em)
 

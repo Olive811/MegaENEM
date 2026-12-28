@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="auto">
+  <style>
+    .axis { stroke: #000000; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .curve { stroke: #000000; stroke-width: 6; stroke-linecap: square; stroke-linejoin: miter; fill: none; }
+    .dotted { stroke: #000000; stroke-width: 2.5; stroke-dasharray: 2, 5; stroke-linecap: round; }
+    .label { font-family: Arial, Helvetica, sans-serif; font-size: 32px; fill: #000000; }
+  </style>
+
+  
+  <rect width="600" height="400" fill="#ffffff" />
+
+  
+  <line class="dotted" x1="120" y1="176" x2="342" y2="176" />
+  <line class="dotted" x1="120" y1="264" x2="182" y2="264" />
+
+  
+  <g id="eixos">
+    
+    <line class="axis" x1="120" y1="325" x2="120" y2="20" />
+    <polygon points="120,10 112,26 128,26" fill="#000000" />
+
+    
+    <line class="axis" x1="120" y1="325" x2="570" y2="325" />
+    <polygon points="580,325 564,317 564,333" fill="#000000" />
+  </g>
+
+  
+  <polyline class="curve" points="122,323 182,264 274,240 342,176 432,176 496,102" />
+
+  
+  <text class="label" x="12" y="42">T (°C)</text>
+  <text class="label" x="32" y="186">2 230</text>
+  <text class="label" x="32" y="274">1 600</text>
+  <text class="label" x="492" y="376">t (min)</text>
+</svg>
