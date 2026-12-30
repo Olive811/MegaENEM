@@ -410,7 +410,7 @@
 
   #align(right)[
     #text(size: 8pt)[
-      #h(5em) isponível em: http://abal.org.br. Acesso em: 11 mar. 2013. 
+      #h(5em) Disponível em: http://abal.org.br. Acesso em: 11 mar. 2013. 
     ]
   ]
 
@@ -453,7 +453,7 @@
 
   #align(right)[
     #text(size: 8pt)[
-      #h(5em) FIGUEIREDO, B. R. Minérios e ambientes. Campinas: Unicamp, 2000.
+      #h(5em) FIGUEIREDO, B. R. *Minérios e ambientes.* Campinas: Unicamp, 2000.
     ]
   ]  
 
