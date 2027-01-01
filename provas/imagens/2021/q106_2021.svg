@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 926 571" width="926" height="571" font-family="Arial, Helvetica, sans-serif" fill="#222" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Fototerapia: conversão da bilirrubina em lumirrubina</title>
+<defs>
+<linearGradient id="luz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0.05"/></linearGradient>
+<radialGradient id="brilho"><stop offset="0.35" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="4" y="3" width="916" height="566" fill="#bcbdc0"/>
+<polygon points="596,77 806,77 882,207 517,207" fill="url(#luz)"/>
+<path d="M596,77 C600,50 645,22 701,22 C757,22 802,50 806,77 Z" fill="#a7a9ac" stroke="#333" stroke-width="1.5"/>
+<rect x="39" y="207" width="370" height="178" fill="#ebecec" stroke="#222" stroke-width="1.5"/>
+<rect x="514" y="207" width="371" height="178" fill="#ebecec" stroke="#222" stroke-width="1.5"/>
+<ellipse cx="247" cy="516" rx="85" ry="27" fill="url(#brilho)"/>
+<ellipse cx="640" cy="516" rx="125" ry="27" fill="url(#brilho)"/>
+<text x="706" y="48" font-size="23" text-anchor="middle" font-weight="bold" textLength="97" lengthAdjust="spacingAndGlyphs">Radiação</text>
+<text x="701" y="72" font-size="20" text-anchor="middle" >400 a 500 nm</text>
+<text x="224" y="195" font-size="23" text-anchor="middle" font-weight="bold" textLength="134" lengthAdjust="spacingAndGlyphs">Lumirrubina</text>
+<text x="699" y="195" font-size="23" text-anchor="middle" font-weight="bold" textLength="120" lengthAdjust="spacingAndGlyphs">Bilirrubina</text>
+<text x="224" y="373" font-size="20" text-anchor="middle" >Forma isomérica</text>
+<text x="290" y="437" font-size="20" text-anchor="middle" >Excreção</text>
+<text x="247" y="522" font-size="20" text-anchor="middle" >Bile, urina</text>
+<text x="640" y="522" font-size="20" text-anchor="middle" >Hiperbilirrubinemia</text>
+<text x="770" y="424" font-size="20" text-anchor="middle" >Não é suficientemente</text>
+<text x="770" y="447" font-size="20" text-anchor="middle" >excretada pelo</text>
+<text x="770" y="470" font-size="20" text-anchor="middle" >recém-nascido</text>
+<g stroke="#222" stroke-width="1.8" fill="none"><path d="M495,296 H440"/><path d="M238,385 V490"/><path d="M628,386 V488" stroke-dasharray="9 6"/></g>
+<path d="M427,296 L444,289 L444,303 Z M238,504 L231,486 L245,486 Z M628,502 L621,484 L635,484 Z"/>
+<text x="628" y="437" font-size="34" text-anchor="middle" font-family="Times New Roman, serif">X</text>
+<g id="bilirrubina-estrutura">
+<line x1="574.6" y1="309.2" x2="561.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="561.0" y1="299.0" x2="568.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="568.0" y1="278.0" x2="592.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="571.0" y1="282.0" x2="589.0" y2="282.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="592.0" y1="278.0" x2="600.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="600.0" y1="299.0" x2="587.3" y2="309.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="561.0" y1="299.0" x2="546.1" y2="307.9" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="556.4" y1="297.1" x2="544.1" y2="304.5" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="534" y="319" font-size="19" text-anchor="middle">O</text>
+<line x1="568.0" y1="278.0" x2="553.0" y2="268.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="592.0" y1="278.0" x2="606.0" y2="266.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="606.0" y1="266.0" x2="600.0" y2="249.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="608.8" y1="261.8" x2="604.8" y2="250.5" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="581" y="321" font-size="19" text-anchor="middle">N</text>
+<text x="581" y="341" font-size="19" text-anchor="middle">H</text>
+<line x1="600.0" y1="299.0" x2="620.0" y2="289.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="604.5" y1="301.2" x2="619.1" y2="293.9" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="620.0" y1="289.0" x2="639.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="620" y="278" font-size="19" text-anchor="middle">H</text>
+<line x1="651.7" y1="309.0" x2="639.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="639.0" y1="299.0" x2="646.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="643.7" y1="297.4" x2="648.8" y2="282.1" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="646.0" y1="278.0" x2="670.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="670.0" y1="278.0" x2="677.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="667.2" y1="282.1" x2="672.3" y2="297.4" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="677.0" y1="299.0" x2="664.3" y2="309.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="658" y="321" font-size="19" text-anchor="middle">N</text>
+<text x="658" y="341" font-size="19" text-anchor="middle">H</text>
+<line x1="646.0" y1="278.0" x2="631.0" y2="268.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="670.0" y1="278.0" x2="680.0" y2="264.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="680.0" y1="264.0" x2="672.0" y2="250.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="677.0" y1="299.0" x2="699.0" y2="288.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="699.0" y1="288.0" x2="721.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="733.7" y1="309.0" x2="721.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="721.0" y1="299.0" x2="728.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="725.7" y1="297.4" x2="730.8" y2="282.1" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="728.0" y1="278.0" x2="752.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="752.0" y1="278.0" x2="760.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="749.3" y1="282.2" x2="755.2" y2="297.6" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="760.0" y1="299.0" x2="746.4" y2="309.2" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="740" y="321" font-size="19" text-anchor="middle">N</text>
+<text x="740" y="341" font-size="19" text-anchor="middle">H</text>
+<line x1="728.0" y1="278.0" x2="719.0" y2="264.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="719.0" y1="264.0" x2="727.0" y2="250.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="752.0" y1="278.0" x2="767.0" y2="268.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="760.0" y1="299.0" x2="780.0" y2="289.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="780.0" y1="289.0" x2="800.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="780.9" y1="293.9" x2="795.5" y2="301.2" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="780" y="278" font-size="19" text-anchor="middle">H</text>
+<line x1="812.7" y1="309.0" x2="800.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="800.0" y1="299.0" x2="807.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="807.0" y1="278.0" x2="831.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="810.0" y1="282.0" x2="828.0" y2="282.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="831.0" y1="278.0" x2="839.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="839.0" y1="299.0" x2="825.4" y2="309.2" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="819" y="321" font-size="19" text-anchor="middle">N</text>
+<text x="819" y="341" font-size="19" text-anchor="middle">H</text>
+<line x1="807.0" y1="278.0" x2="792.0" y2="268.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="831.0" y1="278.0" x2="845.0" y2="266.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="845.0" y1="266.0" x2="839.0" y2="249.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="847.8" y1="261.8" x2="843.8" y2="250.5" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="839.0" y1="299.0" x2="853.9" y2="307.9" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="843.6" y1="297.1" x2="855.9" y2="304.5" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="866" y="319" font-size="19" text-anchor="middle">O</text>
+<text x="652" y="245" font-size="19" text-anchor="middle">HOOC</text>
+<text x="742" y="245" font-size="19" text-anchor="middle">COOH</text>
+</g>
+<g id="lumirrubina-estrutura">
+<line x1="97.9" y1="308.9" x2="86.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="86.0" y1="299.0" x2="93.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="93.0" y1="278.0" x2="117.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="117.0" y1="278.0" x2="124.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="124.0" y1="299.0" x2="110.4" y2="309.2" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="104" y="321" font-size="19" text-anchor="middle">N</text>
+<text x="104" y="341" font-size="19" text-anchor="middle">H</text>
+<line x1="86.0" y1="299.0" x2="71.4" y2="307.9" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="81.4" y1="297.2" x2="69.3" y2="304.5" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="61" y="319" font-size="19" text-anchor="middle">O</text>
+<line x1="93.0" y1="278.0" x2="78.0" y2="268.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="93.0" y1="278.0" x2="104.0" y2="266.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="110" y="265" font-size="19" text-anchor="middle">H</text>
+<line x1="117.0" y1="278.0" x2="132.0" y2="266.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="121.8" y1="279.2" x2="132.2" y2="271.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="132.0" y1="266.0" x2="157.0" y2="266.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="157.0" y1="266.0" x2="172.0" y2="283.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="172.0" y1="283.0" x2="166.0" y2="303.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="166.0" y1="303.0" x2="146.0" y2="314.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="161.4" y1="300.9" x2="146.7" y2="309.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="146.0" y1="314.0" x2="124.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="172.0" y1="283.0" x2="180.0" y2="265.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="172.0" y1="283.0" x2="196.0" y2="276.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="196.0" y1="276.0" x2="206.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="193.5" y1="280.3" x2="201.1" y2="297.8" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="206.0" y1="299.0" x2="190.6" y2="309.5" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="177.2" y1="309.8" x2="166.0" y2="303.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="179.3" y1="306.4" x2="170.6" y2="301.2" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="184" y="321" font-size="19" text-anchor="middle">N</text>
+<line x1="196.0" y1="276.0" x2="206.0" y2="262.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="206.0" y1="262.0" x2="198.0" y2="248.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="206.0" y1="299.0" x2="226.0" y2="288.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="226.0" y1="288.0" x2="246.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="258.7" y1="309.0" x2="246.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="246.0" y1="299.0" x2="253.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="250.7" y1="297.4" x2="255.8" y2="282.1" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="253.0" y1="278.0" x2="277.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="277.0" y1="278.0" x2="285.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="274.3" y1="282.2" x2="280.2" y2="297.6" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="285.0" y1="299.0" x2="271.4" y2="309.2" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="265" y="321" font-size="19" text-anchor="middle">N</text>
+<text x="265" y="341" font-size="19" text-anchor="middle">H</text>
+<line x1="253.0" y1="278.0" x2="244.0" y2="264.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="244.0" y1="264.0" x2="252.0" y2="250.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="277.0" y1="278.0" x2="292.0" y2="268.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="285.0" y1="299.0" x2="305.0" y2="289.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="305.0" y1="289.0" x2="325.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="305.9" y1="293.9" x2="320.5" y2="301.2" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="305" y="278" font-size="19" text-anchor="middle">H</text>
+<line x1="337.7" y1="309.0" x2="325.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="325.0" y1="299.0" x2="332.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="332.0" y1="278.0" x2="356.0" y2="278.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="335.0" y1="282.0" x2="353.0" y2="282.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="356.0" y1="278.0" x2="364.0" y2="299.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="364.0" y1="299.0" x2="350.4" y2="309.2" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="344" y="321" font-size="19" text-anchor="middle">N</text>
+<text x="344" y="341" font-size="19" text-anchor="middle">H</text>
+<line x1="332.0" y1="278.0" x2="317.0" y2="268.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="356.0" y1="278.0" x2="370.0" y2="266.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="370.0" y1="266.0" x2="364.0" y2="249.0" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="372.8" y1="261.8" x2="368.8" y2="250.5" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="364.0" y1="299.0" x2="378.9" y2="307.9" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<line x1="368.6" y1="297.1" x2="380.9" y2="304.5" stroke="#222" stroke-width="1.5" stroke-linecap="round" />
+<text x="391" y="319" font-size="19" text-anchor="middle">O</text>
+<text x="183" y="243" font-size="19" text-anchor="middle">HOOC</text>
+<text x="265" y="243" font-size="19" text-anchor="middle">COOH</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphNjJlM2Y1Zi1kOTAyLTQ0YzMtYTI5YS04NDE4NTQ4YmY2ZjkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPvGQhG2SOzRQcE/ho0lkAAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0ZjA5N2M0OC1kODhlLTQ5NWUtOWY5NC0wODliYzExZWI5NDlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+CmddeG4eiv6fpBbdmaABQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggixK8P3MKWvxvuilDqJ1lm4V1aXfIQP4uSBbhPlwKaBmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNs4bDZvMzMtViehtW8MAEgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIN7Q2UidCFLPotiNGAjWhJZQ4Zji1WiWxkcE4ZXB9NgqZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GT4xZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE2MmUzZjVmLWQ5MDItNDRjMy1hMjlhLTg0MTg1NDhiZjZmOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFlMjk5NjFjLTMxOTEtNGM5MC1iZTI4LTI0OTI0MjRiYmM4ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCLErw/cwpa/G+6KUOonWWbhXVpd8hA/i5IFuE+XApoGaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg9OmfJvrO9IGxkWTf+uXHg/D+dkUiI83pbXw+cUrtOWaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg0E/pGMqbh5qT6ukxFh0v5FWfUWQqEFDIA/ZUPC9xh+Z0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHyxxSXCS7yX53O5DUGhkRg5reWUQmjy2iv04dH8S5KECRMUaTA9ZUO0qeOMse9jA8zd/xqB/RsUtAZ5By/Jbws=</c2pa:manifest></metadata></svg>

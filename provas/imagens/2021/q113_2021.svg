@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="300" viewBox="0 0 820 300">
+  <defs>
+    <clipPath id="clip-path-1">
+      <path d="M228.188 43.5 L261.188 43.5 L261.188 76.5 L228.188 76.5 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path d="M581.188 43.5 L614.188 43.5 L614.188 76.5 L581.188 76.5 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path d="M646.044 258.5 L613.044 258.5 L613.044 225.5 L646.044 225.5 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-4">
+      <path d="M366.812 258.5 L333.812 258.5 L333.813 225.5 L366.813 225.5 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-5">
+      <path d="M19.5 118.812 L19.5 85.812 L52.5 85.813 L52.5 118.813 Z"/>
+    </clipPath>
+  </defs>
+  <title>q113_2021.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="0" y="0" width="820" height="300" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 36 73.701)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="36" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">Cu</tspan></text>
+    <text transform="matrix(1 0 0 1 353.461 71.688)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="36" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">Cu(NO</tspan><tspan dy="9" font-size="22">3</tspan><tspan dy="-9">)</tspan><tspan dy="9" font-size="22">2</tspan></text>
+    <text transform="matrix(1 0 0 1 691.368 73.016)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="36" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">Cu(OH)</tspan><tspan dy="9" font-size="22">2</tspan></text>
+    <text transform="matrix(1 0 0 1 261.188 249.992)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="36" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">CuSO</tspan><tspan dy="9" font-size="22">4</tspan></text>
+    <text transform="matrix(1 0 0 1 564.226 254.48)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="36" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">CuO</tspan></text>
+    <line class="line" x1="78.844" y1="60" x2="255" y2="60" fill="none" stroke="#231f20" stroke-width="3"/>
+    <g clip-path="url(#clip-path-1)">
+      <polygon points="228.188,43.5 261.188,60 228.188,76.5" fill="#231f20"/>
+    </g>
+    <text transform="matrix(1 0 0 1 168 30)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="34" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">HNO</tspan><tspan dy="8" font-size="22">3</tspan></text>
+    <text transform="matrix(1 0 0 1 168 92)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="34" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">I</tspan></text>
+    <line class="line" x1="448" y1="60" x2="608" y2="60" fill="none" stroke="#231f20" stroke-width="3"/>
+    <g clip-path="url(#clip-path-2)">
+      <polygon points="581.188,43.5 614.188,60 581.188,76.5" fill="#231f20"/>
+    </g>
+    <text transform="matrix(1 0 0 1 517.769 48.393)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="34" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">NaOH</tspan></text>
+    <text transform="matrix(1 0 0 1 517.769 95.107)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="34" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">II</tspan></text>
+    <polyline class="line" points="766.791,60 798,60 798,242 674.614,242" fill="none" stroke="#231f20" stroke-width="3"/>
+    <g clip-path="url(#clip-path-3)">
+      <polygon points="646.044,258.5 613.044,242 646.044,225.5" fill="#231f20"/>
+    </g>
+    <text transform="matrix(1 0 0 1 712 229.189)" x="0" y="0" xml:space="preserve" font-family="&apos;Nimbus Roman&apos;, sans-serif" font-size="34" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">Δ</tspan></text>
+    <text transform="matrix(1 0 0 1 712 277.337)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="34" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">III</tspan></text>
+    <line class="line" x1="505" y1="242" x2="340" y2="242" fill="none" stroke="#231f20" stroke-width="3"/>
+    <g clip-path="url(#clip-path-4)">
+      <polygon points="366.812,258.5 333.813,242 366.813,225.5" fill="#231f20"/>
+    </g>
+    <text transform="matrix(1 0 0 1 436.817 228.792)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="34" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">H</tspan><tspan dy="8" font-size="22">2</tspan><tspan dy="-8">SO</tspan><tspan dy="8" font-size="22">4</tspan></text>
+    <text transform="matrix(1 0 0 1 438.562 277.337)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="34" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">IV</tspan></text>
+    <polyline class="line" points="188,242 36,242 36,92" fill="none" stroke="#231f20" stroke-width="3"/>
+    <g clip-path="url(#clip-path-5)">
+      <polygon points="19.5,118.812 36,85.813 52.5,118.813" fill="#231f20"/>
+    </g>
+    <text transform="matrix(1 0 0 1 112 230.992)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="34" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">Zn, HCl</tspan></text>
+    <text transform="matrix(1 0 0 1 112 277.337)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="34" fill="#231f20" text-anchor="middle"><tspan x="0" y="0">V</tspan></text>
+    <line class="line" x1="638" y1="242" x2="798" y2="242" fill="none" stroke="#231f20" stroke-width="3"/>
+  </g>
+</svg>
